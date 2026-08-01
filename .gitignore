@@ -31,3 +31,6 @@ go.work.sum
 # .idea/
 # .vscode/
 tmp/
+
+# Benchmark snapshots are published to the project Wiki.
+benchmarks/results/*

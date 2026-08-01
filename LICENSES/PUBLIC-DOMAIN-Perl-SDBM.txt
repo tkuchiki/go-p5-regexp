@@ -1,0 +1,7 @@
+The sdbm implementation statically linked through Perl's SDBM_File extension
+contains the following upstream statement:
+
+    sdbm - ndbm work-alike hashed database library
+    based on Per-Aake Larson's Dynamic Hashing algorithms. BIT 18 (1978).
+    author: oz@nexus.yorku.ca
+    status: public domain. keep it that way.

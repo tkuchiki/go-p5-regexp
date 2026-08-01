@@ -11,6 +11,9 @@ not need Docker, Perl, a C compiler, cgo, or an external runtime. Normal
 - `goccy/wasmify`: v0.4.10, commit `3031adcb58810d2c8fe39b53946de86023200e51`
 - `goccy/wasm2go`: v0.4.4
 - Docker image: `ghcr.io/goccy/wasmify:v0.4.10`
+- WASI SDK: 31.0 (installed by the pinned wasmify image)
+- LLVM: commit `4434dabb69916856b824f68a64b029c67175e532`
+- wasi-libc: commit `2fc32bc81b9f07f8d9525edea59bfbaf760c06d6`
 
 The local changes are the regex-specific functions in `bridge/pl.h` and
 `bridge/perl.cc`, the package and generator configuration, the extended buf
