@@ -43,7 +43,6 @@ type Wasi_snapshot_preview1Imports interface {
 	Fd_readdir(m *Module, l0 int32, l1 int32, l2 int32, l3 int64, l4 int32) int32
 	Fd_renumber(m *Module, l0 int32, l1 int32) int32
 	Fd_seek(m *Module, l0 int32, l1 int64, l2 int32, l3 int32) int32
-	Fd_sync(m *Module, l0 int32) int32
 	Fd_tell(m *Module, l0 int32, l1 int32) int32
 	Fd_write(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	Path_create_directory(m *Module, l0 int32, l1 int32, l2 int32) int32
@@ -64,36 +63,13 @@ type Wasi_snapshot_preview1Imports interface {
 }
 type EnvImports interface {
 	Getuid(m *Module) int32
-	Getpwuid(m *Module, l0 int32) int32
-	Getpwnam(m *Module, l0 int32) int32
-	Sigemptyset(m *Module, l0 int32) int32
-	Sigaddset(m *Module, l0 int32, l1 int32) int32
-	Sigdelset(m *Module, l0 int32, l1 int32) int32
-	Sigfillset(m *Module, l0 int32) int32
-	Sigismember(m *Module, l0 int32, l1 int32) int32
-	Sigprocmask(m *Module, l0 int32, l1 int32, l2 int32) int32
-	Sigaction(m *Module, l0 int32, l1 int32, l2 int32) int32
-	Sigsuspend(m *Module, l0 int32) int32
-	Sigpending(m *Module, l0 int32) int32
-	Dup2(m *Module, l0 int32, l1 int32) int32
-	Nice(m *Module, l0 int32) int32
-	Setpgid(m *Module, l0 int32, l1 int32) int32
-	Setsid(m *Module) int32
-	Mkfifo(m *Module, l0 int32, l1 int32) int32
-	Dup(m *Module, l0 int32) int32
-	Tzset(m *Module)
-	Cuserid(m *Module, l0 int32) int32
-	Pause(m *Module) int32
-	Setgid(m *Module, l0 int32) int32
-	Setuid(m *Module, l0 int32) int32
-	Ttyname(m *Module, l0 int32) int32
-	Lchown(m *Module, l0 int32, l1 int32, l2 int32) int32
-	Gethostbyname(m *Module, l0 int32) int32
 	Geteuid(m *Module) int32
 	Getgid(m *Module) int32
 	Getegid(m *Module) int32
 	Getpid(m *Module) int32
 	Kill(m *Module, l0 int32, l1 int32) int32
+	Dup(m *Module, l0 int32) int32
+	Dup2(m *Module, l0 int32, l1 int32) int32
 	Mkstemp(m *Module, l0 int32) int32
 	Socketpair(m *Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 	Getsockname(m *Module, l0 int32, l1 int32, l2 int32) int32
@@ -104,6 +80,11 @@ type EnvImports interface {
 	Chown(m *Module, l0 int32, l1 int32, l2 int32) int32
 	Killpg(m *Module, l0 int32, l1 int32) int32
 	Getgroups(m *Module, l0 int32, l1 int32) int32
+	Sigemptyset(m *Module, l0 int32) int32
+	Sigaddset(m *Module, l0 int32, l1 int32) int32
+	Sigprocmask(m *Module, l0 int32, l1 int32, l2 int32) int32
+	Sigaction(m *Module, l0 int32, l1 int32, l2 int32) int32
+	Sigismember(m *Module, l0 int32, l1 int32) int32
 	Setreuid(m *Module, l0 int32, l1 int32) int32
 	Seteuid(m *Module, l0 int32) int32
 	Setregid(m *Module, l0 int32, l1 int32) int32
@@ -120,11 +101,15 @@ type EnvImports interface {
 	Getpeername(m *Module, l0 int32, l1 int32, l2 int32) int32
 	Fchdir(m *Module, l0 int32) int32
 	Chroot(m *Module, l0 int32) int32
+	Sigfillset(m *Module, l0 int32) int32
 	Getppid(m *Module) int32
 	Getpgid(m *Module, l0 int32) int32
+	Setpgid(m *Module, l0 int32, l1 int32) int32
 	Getpriority(m *Module, l0 int32, l1 int32) int32
 	Setpriority(m *Module, l0 int32, l1 int32, l2 int32) int32
 	Alarm(m *Module, l0 int32) int32
+	Pause(m *Module) int32
+	Gethostbyname(m *Module, l0 int32) int32
 	Gethostbyaddr(m *Module, l0 int32, l1 int32, l2 int32) int32
 	Gethostent(m *Module) int32
 	Getnetbyname(m *Module, l0 int32) int32
@@ -148,6 +133,8 @@ type EnvImports interface {
 	Endgrent(m *Module)
 	Setpwent(m *Module)
 	Endpwent(m *Module)
+	Getpwnam(m *Module, l0 int32) int32
+	Getpwuid(m *Module, l0 int32) int32
 	Getpwent(m *Module) int32
 	Getgrnam(m *Module, l0 int32) int32
 	Getgrgid(m *Module, l0 int32) int32
@@ -299,13 +286,6 @@ func I32_rem_u(x, y uint32) uint32 {
 	return x % y
 }
 
-func I64_rem_u(x, y uint64) uint64 {
-	if y == 0 {
-		Wasm_trap_div_zero()
-	}
-	return x % y
-}
-
 func I32_rotl(x, y int32) int32 { return int32(bits.RotateLeft32(uint32(x), int(y&31))) }
 
 func I32_rotr(x, y int32) int32 { return int32(bits.RotateLeft32(uint32(x), -int(y&31))) }
@@ -437,7 +417,6 @@ func AccessMemory(m *Module, f func(mem []byte)) { m.MemMu.Lock(); defer m.MemMu
 func I32_div_u_s(x, y int32) int32 { return int32(I32_div_u(uint32(x), uint32(y))) }
 func I32_rem_u_s(x, y int32) int32 { return int32(I32_rem_u(uint32(x), uint32(y))) }
 func I64_div_u_s(x, y int64) int64 { return int64(I64_div_u(uint64(x), uint64(y))) }
-func I64_rem_u_s(x, y int64) int64 { return int64(I64_rem_u(uint64(x), uint64(y))) }
 
 func F32_add(x, y float32) float32 { return x + y }
 func F32_sub(x, y float32) float32 { return x - y }

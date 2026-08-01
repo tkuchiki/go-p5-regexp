@@ -21,7 +21,9 @@ executable. It differs from the Standard Version in the following ways:
 - Perl is compiled for `wasm32-wasi` and translated into Pure Go code.
 - It exposes a private regex-only bridge instead of the Perl command-line
   interface.
-- The bridge returns capture byte offsets and supports host-side interruption.
+- The bridge returns capture byte offsets directly.
+- Optional static XS extensions and general-purpose eval entry points are
+  omitted from the embedded build.
 - The generated WASI environment uses a deterministic locale and replaces or
   stubs unavailable host capabilities.
 
@@ -32,29 +34,19 @@ build are recorded in `runtime-src/README.md`.
 
 ### Separately licensed code included by Perl
 
-The statically linked Perl build also contains the following code with
-separate permissive licenses:
+The linked Perl core also contains the following code and data with separate
+permissive licenses:
 
-- `ext/File-Glob/bsd_glob.c`, derived from Berkeley code contributed by Guido
-  van Rossum: `LICENSES/BSD-3-Clause-Perl-File-Glob.txt`
-- the `bsd_realpath` implementation in `dist/PathTools/Cwd.xs`, by Constantin
-  S. Svintsoff: `LICENSES/BSD-3-Clause-Perl-Cwd.txt`
-- the `strptime` implementation in `cpan/Time-Piece/Piece.xs`, by Powerdog
-  Industries: `LICENSES/BSD-2-Clause-Perl-Time-Piece.txt`
 - `time64.c`, by Michael G Schwern: `LICENSES/MIT-Perl-time64.txt`
 - UTF-8 DFA tables and code adapted from Bjoern Hoehrmann's implementation:
   `LICENSES/MIT-Perl-UTF8-DFA.txt`
-- libbzip2 1.0.8, statically linked through `Compress::Raw::Bzip2`:
-  `LICENSES/bzip2-1.0.8.txt`
-- zlib 1.3.2, statically linked through `Compress::Raw::Zlib`:
-  `LICENSES/zlib-1.3.2.txt`
-- the RFC 1321 reference implementation used by `Digest::MD5`, including its
-  RSA Data Security, Inc. notice:
-  `LICENSES/Perl-Digest-MD5-RSA-notice.txt`
-- Unicode 16.0 data-derived tables used by Perl's regex and Encode support:
+- Unicode 16.0 data-derived tables used by Perl's regex core:
   `LICENSES/Unicode-Data-Files-and-Software.txt`
-- the public-domain sdbm implementation linked through `SDBM_File`:
-  `LICENSES/PUBLIC-DOMAIN-Perl-SDBM.txt`
+
+Unmodified license texts for optional Perl extensions excluded from this
+runtime remain in `LICENSES/` as conservative source-provenance records. Their
+presence does not mean those extension implementations are linked into the
+distributed runtime.
 
 ## WASI SDK and wasi-libc
 
@@ -83,4 +75,7 @@ from these MIT-licensed projects by Masaaki Goshima:
 
 The corresponding MIT notices are in `LICENSES/MIT-*.txt`. The files have been
 modified for a private regex-only API, a repository-local import path, capture
-offset results, and a deterministic WASI locale.
+offset results, a deterministic WASI locale, and correction of invalid arm64
+assembly operands emitted by the pinned generator. These modifications are
+made under the projects' MIT licenses; their copyright and license notices are
+retained unchanged.

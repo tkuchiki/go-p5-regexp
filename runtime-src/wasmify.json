@@ -27,7 +27,7 @@
       "source_dirs": [
         "perl5"
       ],
-      "description": "Static Perl interpreter library (wasm32-wasi). The embedding API in perl.h (perl_new/perl_eval/perl_close) links against this. Perl's C core is a flat set of ~50 .c files at the repo root (perl.c, sv.c, op.c, pp*.c, regcomp.c, run.c, ...)."
+      "description": "Static Perl interpreter library (wasm32-wasi). A private regex-only API links against Perl's C core (regcomp.c, regexec.c, and their runtime dependencies)."
     },
     {
       "name": "perl",
@@ -54,7 +54,7 @@
   ],
   "build_commands": {
     "configure": "bash scripts/wasi-configure.sh",
-    "build": "sh -c 'make -j$(getconf _NPROCESSORS_ONLN) $(sed -n \"s/^nonxs_ext = *//p\" Makefile) \u0026\u0026 make -j$(getconf _NPROCESSORS_ONLN) libperl.a ext.libs'"
+    "build": "sh -c 'make -j1 $(sed -n \"s/^nonxs_ext = *//p\" Makefile) \u0026\u0026 make -j$(getconf _NPROCESSORS_ONLN) libperl.a ext.libs'"
   },
   "user_selection": {
     "target_name": "libperl",
@@ -71,13 +71,9 @@
     "StackSize": 8388608,
     "ExportFunctions": [
       "perl_new",
-      "perl_eval",
       "perl_regex_compile",
       "perl_regex_exec",
-      "perl_regex_match",
-      "perl_regex_free",
-      "perl_close",
-      "perl_interrupt_addr"
+      "perl_regex_free"
     ]
   },
   "phases": {

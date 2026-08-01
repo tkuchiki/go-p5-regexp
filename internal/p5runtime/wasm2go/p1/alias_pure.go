@@ -7,1310 +7,1079 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn162 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn162
-func Fn162(m *base.Module, l0 int32) int32
+//go:linkname Fn143 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn143
+func Fn143(m *base.Module, l0 int64, l1 int32, l2 int64, l3 int32) int64
+
+//go:linkname Fn146 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn146
+func Fn146(m *base.Module, l0 int32)
+
+//go:linkname Fn154 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn154
+func Fn154(m *base.Module, l0 int32) int32
+
+//go:linkname Fn157 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn157
+func Fn157(m *base.Module)
+
+//go:linkname Fn158 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn158
+func Fn158(m *base.Module, l0 int32)
+
+//go:linkname Fn160 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn160
+func Fn160(m *base.Module, l0 int32)
+
+//go:linkname Fn169 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn169
+func Fn169(m *base.Module, l0 int32)
 
 //go:linkname Fn170 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn170
 func Fn170(m *base.Module, l0 int32)
 
-//go:linkname Fn258 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn258
-func Fn258(m *base.Module, l0 int32) int32
+//go:linkname Fn171 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn171
+func Fn171(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn172 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn172
+func Fn172(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn175 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn175
+func Fn175(m *base.Module, l0 int32) int32
+
+//go:linkname Fn177 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn177
+func Fn177(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn179 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn179
+func Fn179(m *base.Module, l0 int32) int32
+
+//go:linkname Fn180 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn180
+func Fn180(m *base.Module, l0 int32) int32
+
+//go:linkname Fn181 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn181
+func Fn181(m *base.Module, l0 int32) int32
+
+//go:linkname Fn182 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn182
+func Fn182(m *base.Module, l0 int32) int32
+
+//go:linkname Fn185 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn185
+func Fn185(m *base.Module, l0 int32) int32
+
+//go:linkname Fn188 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn188
+func Fn188(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn190 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn190
+func Fn190(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn192 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn192
+func Fn192(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn194 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn194
+func Fn194(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn197 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn197
+func Fn197(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn198 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn198
+func Fn198(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn199 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn199
+func Fn199(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn200 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn200
+func Fn200(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn202 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn202
+func Fn202(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn206 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn206
+func Fn206(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn207 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn207
+func Fn207(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn210 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn210
+func Fn210(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn212 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn212
+func Fn212(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn213 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn213
+func Fn213(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn215 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn215
+func Fn215(m *base.Module, l0 int32) int32
+
+//go:linkname Fn216 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn216
+func Fn216(m *base.Module, l0 int32) int32
+
+//go:linkname Fn218 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn218
+func Fn218(m *base.Module, l0 int32) int32
+
+//go:linkname Fn219 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn219
+func Fn219(m *base.Module, l0 int32) int32
+
+//go:linkname Fn222 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn222
+func Fn222(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn224 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn224
+func Fn224(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname Fn226 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn226
+func Fn226(m *base.Module, l0 int32) int32
+
+//go:linkname Fn242 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn242
+func Fn242(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn247 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn247
+func Fn247(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname Fn250 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn250
+func Fn250(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn253 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn253
+func Fn253(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn259 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn259
+func Fn259(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
 //go:linkname Fn262 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn262
 func Fn262(m *base.Module, l0 int32) int32
 
-//go:linkname Fn264 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn264
-func Fn264(m *base.Module, l0 int32) int32
+//go:linkname Fn269 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn269
+func Fn269(m *base.Module, l0 int32) int32
 
-//go:linkname Fn300 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn300
-func Fn300(m *base.Module, l0 int32)
+//go:linkname Fn275 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn275
+func Fn275(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn306 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn306
-func Fn306(m *base.Module, l0 int32) int32
+//go:linkname Fn286 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn286
+func Fn286(m *base.Module, l0 int32) int32
 
-//go:linkname Fn335 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn335
-func Fn335(m *base.Module, l0 int32) int32
+//go:linkname Fn294 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn294
+func Fn294(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname Fn309 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn309
+func Fn309(m *base.Module, l0 int32) int32
 
 //go:linkname Fn359 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn359
-func Fn359(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32)
+func Fn359(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn387 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn387
-func Fn387(m *base.Module, l0 int32) int32
+func Fn387(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn411 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn411
-func Fn411(m *base.Module, l0 int32) float64
+//go:linkname Fn390 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn390
+func Fn390(m *base.Module, l0 int32) int32
 
-//go:linkname Fn452 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn452
-func Fn452(m *base.Module)
+//go:linkname Fn392 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn392
+func Fn392(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn461 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn461
-func Fn461(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn395 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn395
+func Fn395(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn469 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn469
-func Fn469(m *base.Module, l0 int32)
+//go:linkname Fn407 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn407
+func Fn407(m *base.Module, l0 int32)
 
-//go:linkname Fn541 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn541
-func Fn541(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn419 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn419
+func Fn419(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn420 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn420
+func Fn420(m *base.Module, l0 int32)
+
+//go:linkname Fn423 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn423
+func Fn423(m *base.Module, l0 int32) int32
+
+//go:linkname Fn425 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn425
+func Fn425(m *base.Module, l0 int32) int32
+
+//go:linkname Fn427 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn427
+func Fn427(m *base.Module, l0 int32) int32
+
+//go:linkname Fn428 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn428
+func Fn428(m *base.Module, l0 int32) int32
+
+//go:linkname Fn441 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn441
+func Fn441(m *base.Module, l0 int32) int32
+
+//go:linkname Fn477 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn477
+func Fn477(m *base.Module, l0 int32)
+
+//go:linkname Fn478 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn478
+func Fn478(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn480 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn480
+func Fn480(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn481 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn481
+func Fn481(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn482 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn482
+func Fn482(m *base.Module, l0 int32) int32
+
+//go:linkname Fn483 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn483
+func Fn483(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn485 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn485
+func Fn485(m *base.Module, l0 int32)
+
+//go:linkname Fn487 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn487
+func Fn487(m *base.Module, l0 int32)
+
+//go:linkname Fn490 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn490
+func Fn490(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn494 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn494
+func Fn494(m *base.Module, l0 int32) int32
+
+//go:linkname Fn495 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn495
+func Fn495(m *base.Module, l0 int32) int32
+
+//go:linkname Fn513 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn513
+func Fn513(m *base.Module, l0 int32) float64
+
+//go:linkname Fn532 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn532
+func Fn532(m *base.Module, l0 int32) int32
+
+//go:linkname Fn542 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn542
+func Fn542(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn555 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn555
+func Fn555(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn558 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn558
+func Fn558(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn559 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn559
+func Fn559(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn560 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn560
+func Fn560(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn561 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn561
-func Fn561(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn561(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn788 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn788
-func Fn788(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn575 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn575
+func Fn575(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
-//go:linkname Fn887 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn887
-func Fn887(m *base.Module)
+//go:linkname Fn576 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn576
+func Fn576(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32) int32
 
-//go:linkname Fn891 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn891
-func Fn891(m *base.Module, l0 int32) int32
+//go:linkname Fn580 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn580
+func Fn580(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn911 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn911
-func Fn911(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn581 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn581
+func Fn581(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn995 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn995
-func Fn995(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn592 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn592
+func Fn592(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1004 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1004
-func Fn1004(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn595 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn595
+func Fn595(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn598 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn598
+func Fn598(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname Fn599 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn599
+func Fn599(m *base.Module, l0 int32) int32
+
+//go:linkname Fn607 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn607
+func Fn607(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn612 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn612
+func Fn612(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn614 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn614
+func Fn614(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn615 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn615
+func Fn615(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn618 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn618
+func Fn618(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn619 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn619
+func Fn619(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn623 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn623
+func Fn623(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn624 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn624
+func Fn624(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn625 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn625
+func Fn625(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn627 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn627
+func Fn627(m *base.Module, l0 int32) int32
+
+//go:linkname Fn631 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn631
+func Fn631(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn634 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn634
+func Fn634(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn638 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn638
+func Fn638(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn639 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn639
+func Fn639(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+
+//go:linkname Fn640 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn640
+func Fn640(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn643 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn643
+func Fn643(m *base.Module) int32
+
+//go:linkname Fn646 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn646
+func Fn646(m *base.Module, l0 int32) int32
+
+//go:linkname Fn650 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn650
+func Fn650(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn657 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn657
+func Fn657(m *base.Module, l0 int32) int32
+
+//go:linkname Fn658 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn658
+func Fn658(m *base.Module, l0 int32) int32
+
+//go:linkname Fn659 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn659
+func Fn659(m *base.Module, l0 int32)
+
+//go:linkname Fn660 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn660
+func Fn660(m *base.Module, l0 int32) int32
+
+//go:linkname Fn661 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn661
+func Fn661(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn663 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn663
+func Fn663(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn667 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn667
+func Fn667(m *base.Module, l0 int32) int32
+
+//go:linkname Fn678 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn678
+func Fn678(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn680 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn680
+func Fn680(m *base.Module, l0 int32) int32
+
+//go:linkname Fn681 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn681
+func Fn681(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn682 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn682
+func Fn682(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname Fn684 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn684
+func Fn684(m *base.Module, l0 int32)
+
+//go:linkname Fn688 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn688
+func Fn688(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn690 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn690
+func Fn690(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+
+//go:linkname Fn691 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn691
+func Fn691(m *base.Module, l0 int32) int32
+
+//go:linkname Fn702 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn702
+func Fn702(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn704 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn704
+func Fn704(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn705 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn705
+func Fn705(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn712 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn712
+func Fn712(m *base.Module, l0 int32)
+
+//go:linkname Fn716 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn716
+func Fn716(m *base.Module, l0 int32)
+
+//go:linkname Fn717 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn717
+func Fn717(m *base.Module, l0 int32) int32
+
+//go:linkname Fn722 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn722
+func Fn722(m *base.Module, l0 int32)
+
+//go:linkname Fn723 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn723
+func Fn723(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn724 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn724
+func Fn724(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn725 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn725
+func Fn725(m *base.Module, l0 int32)
+
+//go:linkname Fn741 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn741
+func Fn741(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn745 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn745
+func Fn745(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn755 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn755
+func Fn755(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn758 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn758
+func Fn758(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname Fn760 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn760
+func Fn760(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn761 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn761
+func Fn761(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+
+//go:linkname Fn767 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn767
+func Fn767(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn782 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn782
+func Fn782(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn800 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn800
+func Fn800(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn807 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn807
+func Fn807(m *base.Module, l0 int32) int32
+
+//go:linkname Fn808 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn808
+func Fn808(m *base.Module, l0 int32) int32
+
+//go:linkname Fn811 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn811
+func Fn811(m *base.Module, l0 int32)
+
+//go:linkname Fn816 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn816
+func Fn816(m *base.Module, l0 int32)
+
+//go:linkname Fn826 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn826
+func Fn826(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn831 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn831
+func Fn831(m *base.Module, l0 int32) int32
+
+//go:linkname Fn835 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn835
+func Fn835(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn838 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn838
+func Fn838(m *base.Module, l0 int32)
+
+//go:linkname Fn842 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn842
+func Fn842(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn843 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn843
+func Fn843(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn845 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn845
+func Fn845(m *base.Module, l0 int32) int32
+
+//go:linkname Fn857 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn857
+func Fn857(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn859 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn859
+func Fn859(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn876 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn876
+func Fn876(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn881 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn881
+func Fn881(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn886 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn886
+func Fn886(m *base.Module, l0 int32)
+
+//go:linkname Fn889 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn889
+func Fn889(m *base.Module, l0 int32) int32
+
+//go:linkname Fn898 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn898
+func Fn898(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn903 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn903
+func Fn903(m *base.Module) int32
+
+//go:linkname Fn906 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn906
+func Fn906(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+
+//go:linkname Fn910 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn910
+func Fn910(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn978 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn978
+func Fn978(m *base.Module, l0 int32) int32
+
+//go:linkname Fn981 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn981
+func Fn981(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn1010 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1010
+func Fn1010(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn1034 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1034
+func Fn1034(m *base.Module, l0 int32)
+
+//go:linkname Fn1038 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1038
+func Fn1038(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
 //go:linkname Fn1039 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1039
 func Fn1039(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1042 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1042
-func Fn1042(m *base.Module, l0 int32)
-
-//go:linkname Fn1044 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1044
-func Fn1044(m *base.Module, l0 int32)
-
-//go:linkname Fn1053 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1053
-func Fn1053(m *base.Module, l0 int32)
-
-//go:linkname Fn1054 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1054
-func Fn1054(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1055 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1055
-func Fn1055(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn1056 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1056
-func Fn1056(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1057 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1057
-func Fn1057(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1043 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1043
+func Fn1043(m *base.Module, l0 int32)
 
 //go:linkname Fn1059 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1059
 func Fn1059(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1061 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1061
-func Fn1061(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1062 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1062
-func Fn1062(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1063 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1063
-func Fn1063(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1064 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1064
-func Fn1064(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1067 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1067
-func Fn1067(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1069 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1069
-func Fn1069(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1070 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1070
-func Fn1070(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1071 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1071
-func Fn1071(m *base.Module, l0 int32, l1 int32, l2 int32)
-
 //go:linkname Fn1072 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1072
-func Fn1072(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn1072(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1074 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1074
-func Fn1074(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1076 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1076
-func Fn1076(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1079 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1079
-func Fn1079(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1073 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1073
+func Fn1073(m *base.Module, l0 int32) int32
 
 //go:linkname Fn1080 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1080
-func Fn1080(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1081 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1081
-func Fn1081(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn1082 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1082
-func Fn1082(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1087 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1087
-func Fn1087(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn1088 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1088
-func Fn1088(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1089 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1089
-func Fn1089(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1090 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1090
-func Fn1090(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1091 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1091
-func Fn1091(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1092 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1092
-func Fn1092(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1094 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1094
-func Fn1094(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1096 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1096
-func Fn1096(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn1097 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1097
-func Fn1097(m *base.Module, l0 int32) int32
+func Fn1080(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1098 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1098
-func Fn1098(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1100 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1100
-func Fn1100(m *base.Module, l0 int32) int32
+func Fn1098(m *base.Module) int32
 
 //go:linkname Fn1101 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1101
-func Fn1101(m *base.Module, l0 int32) int32
+func Fn1101(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1105 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1105
-func Fn1105(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn1215 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1215
+func Fn1215(m *base.Module, l0 int32)
 
-//go:linkname Fn1107 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1107
-func Fn1107(m *base.Module, l0 int32) int32
+//go:linkname Fn1217 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1217
+func Fn1217(m *base.Module, l0 int32)
 
-//go:linkname Fn1111 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1111
-func Fn1111(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1218 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1218
+func Fn1218(m *base.Module, l0 int32)
 
-//go:linkname Fn1112 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1112
-func Fn1112(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1219 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1219
+func Fn1219(m *base.Module, l0 int32)
 
-//go:linkname Fn1117 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1117
-func Fn1117(m *base.Module, l0 int32) int32
+//go:linkname Fn1223 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1223
+func Fn1223(m *base.Module, l0 int32)
 
-//go:linkname Fn1118 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1118
-func Fn1118(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1228 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1228
+func Fn1228(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1119 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1119
-func Fn1119(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1231 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1231
+func Fn1231(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1120 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1120
-func Fn1120(m *base.Module, l0 int32)
+//go:linkname Fn1244 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1244
+func Fn1244(m *base.Module) int32
 
-//go:linkname Fn1123 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1123
-func Fn1123(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1131 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1131
-func Fn1131(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1132 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1132
-func Fn1132(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1134 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1134
-func Fn1134(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1135 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1135
-func Fn1135(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn1136 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1136
-func Fn1136(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn1137 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1137
-func Fn1137(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1138 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1138
-func Fn1138(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn1140 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1140
-func Fn1140(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn1154 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1154
-func Fn1154(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1167 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1167
-func Fn1167(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1173 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1173
-func Fn1173(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
-
-//go:linkname Fn1242 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1242
-func Fn1242(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn1253 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1253
-func Fn1253(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1258 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1258
-func Fn1258(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1262 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1262
-func Fn1262(m *base.Module)
-
-//go:linkname Fn1263 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1263
-func Fn1263(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1264 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1264
-func Fn1264(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1255 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1255
+func Fn1255(m *base.Module, l0 int32)
 
 //go:linkname Fn1268 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1268
-func Fn1268(m *base.Module, l0 int32) int32
+func Fn1268(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1270 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1270
-func Fn1270(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1273 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1273
+func Fn1273(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1284 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1284
-func Fn1284(m *base.Module, l0 int32)
-
-//go:linkname Fn1286 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1286
-func Fn1286(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1287 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1287
-func Fn1287(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1291 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1291
-func Fn1291(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1293 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1293
-func Fn1293(m *base.Module, l0 int32)
-
-//go:linkname Fn1300 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1300
-func Fn1300(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn1302 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1302
-func Fn1302(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1303 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1303
-func Fn1303(m *base.Module, l0 int32) int32
+//go:linkname Fn1288 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1288
+func Fn1288(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn1305 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1305
-func Fn1305(m *base.Module, l0 int32) int32
+func Fn1305(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1354 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1354
-func Fn1354(m *base.Module, l0 int32)
+//go:linkname Fn1308 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1308
+func Fn1308(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1355 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1355
-func Fn1355(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1314 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1314
+func Fn1314(m *base.Module) int32
 
-//go:linkname Fn1356 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1356
-func Fn1356(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+//go:linkname Fn1326 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1326
+func Fn1326(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1357 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1357
-func Fn1357(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1327 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1327
+func Fn1327(m *base.Module) int32
 
-//go:linkname Fn1358 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1358
-func Fn1358(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1330 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1330
+func Fn1330(m *base.Module) int32
 
-//go:linkname Fn1359 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1359
-func Fn1359(m *base.Module, l0 int32) int32
+//go:linkname Fn1338 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1338
+func Fn1338(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1360 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1360
-func Fn1360(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1341 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1341
+func Fn1341(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1362 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1362
-func Fn1362(m *base.Module, l0 int32)
+//go:linkname Fn1348 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1348
+func Fn1348(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1366 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1366
-func Fn1366(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1395 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1395
+func Fn1395(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn1367 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1367
-func Fn1367(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1414 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1414
+func Fn1414(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1370 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1370
-func Fn1370(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1496 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1496
+func Fn1496(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
 
-//go:linkname Fn1371 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1371
-func Fn1371(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1372 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1372
-func Fn1372(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1373 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1373
-func Fn1373(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1378 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1378
-func Fn1378(m *base.Module)
-
-//go:linkname Fn1379 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1379
-func Fn1379(m *base.Module)
-
-//go:linkname Fn1391 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1391
-func Fn1391(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1393 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1393
-func Fn1393(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1400 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1400
-func Fn1400(m *base.Module, l0 int32)
-
-//go:linkname Fn1401 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1401
-func Fn1401(m *base.Module, l0 int32)
-
-//go:linkname Fn1408 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1408
-func Fn1408(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1419 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1419
-func Fn1419(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1446 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1446
-func Fn1446(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1448 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1448
-func Fn1448(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1464 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1464
-func Fn1464(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
-
-//go:linkname Fn1465 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1465
-func Fn1465(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
-
-//go:linkname Fn1473 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1473
-func Fn1473(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn1478 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1478
-func Fn1478(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32)
-
-//go:linkname Fn1491 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1491
-func Fn1491(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1494 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1494
-func Fn1494(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1497 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1497
-func Fn1497(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn1498 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1498
-func Fn1498(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1500 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1500
-func Fn1500(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1501 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1501
-func Fn1501(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1504 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1504
-func Fn1504(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1506 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1506
-func Fn1506(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1508 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1508
-func Fn1508(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn1509 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1509
-func Fn1509(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1511 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1511
-func Fn1511(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1513 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1513
-func Fn1513(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1514 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1514
-func Fn1514(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1515 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1515
-func Fn1515(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1517 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1517
-func Fn1517(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1518 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1518
-func Fn1518(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1499 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1499
+func Fn1499(m *base.Module, l0 int32) int32
 
 //go:linkname Fn1522 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1522
-func Fn1522(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1523 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1523
-func Fn1523(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn1524 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1524
-func Fn1524(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn1527 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1527
-func Fn1527(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1528 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1528
-func Fn1528(m *base.Module, l0 int32)
-
-//go:linkname Fn1530 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1530
-func Fn1530(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1531 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1531
-func Fn1531(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+func Fn1522(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn1533 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1533
-func Fn1533(m *base.Module, l0 int32)
-
-//go:linkname Fn1535 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1535
-func Fn1535(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1538 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1538
-func Fn1538(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn1539 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1539
-func Fn1539(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
-
-//go:linkname Fn1540 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1540
-func Fn1540(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1542 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1542
-func Fn1542(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn1533(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
 //go:linkname Fn1543 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1543
-func Fn1543(m *base.Module) int32
-
-//go:linkname Fn1546 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1546
-func Fn1546(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1548 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1548
-func Fn1548(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn1550 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1550
-func Fn1550(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1552 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1552
-func Fn1552(m *base.Module, l0 int32)
-
-//go:linkname Fn1553 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1553
-func Fn1553(m *base.Module, l0 int32)
-
-//go:linkname Fn1557 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1557
-func Fn1557(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1558 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1558
-func Fn1558(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1559 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1559
-func Fn1559(m *base.Module, l0 int32)
-
-//go:linkname Fn1560 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1560
-func Fn1560(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1561 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1561
-func Fn1561(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1562 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1562
-func Fn1562(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1564 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1564
-func Fn1564(m *base.Module, l0 int32, l1 int32)
+func Fn1543(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1566 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1566
-func Fn1566(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1567 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1567
-func Fn1567(m *base.Module, l0 int32, l1 int32)
+func Fn1566(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
 //go:linkname Fn1568 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1568
-func Fn1568(m *base.Module, l0 int32) int32
+func Fn1568(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1570 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1570
-func Fn1570(m *base.Module, l0 int32)
+//go:linkname Fn1569 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1569
+func Fn1569(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1574 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1574
-func Fn1574(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn1575 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1575
-func Fn1575(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn1571 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1571
+func Fn1571(m *base.Module) int32
 
 //go:linkname Fn1576 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1576
-func Fn1576(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+func Fn1576(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1580 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1580
-func Fn1580(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn1582 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1582
-func Fn1582(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1583 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1583
-func Fn1583(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1585 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1585
-func Fn1585(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
-
-//go:linkname Fn1587 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1587
-func Fn1587(m *base.Module, l0 int32)
-
-//go:linkname Fn1590 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1590
-func Fn1590(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1591 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1591
-func Fn1591(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn1592 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1592
-func Fn1592(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1579 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1579
+func Fn1579(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
 //go:linkname Fn1593 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1593
-func Fn1593(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
+func Fn1593(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1594 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1594
-func Fn1594(m *base.Module, l0 int32) int32
+//go:linkname Fn1603 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1603
+func Fn1603(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1597 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1597
-func Fn1597(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1633 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1633
+func Fn1633(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
 
-//go:linkname Fn1617 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1617
-func Fn1617(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1657 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1657
+func Fn1657(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1623 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1623
-func Fn1623(m *base.Module, l0 int32)
+//go:linkname Fn1658 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1658
+func Fn1658(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1627 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1627
-func Fn1627(m *base.Module, l0 int32)
+//go:linkname Fn1659 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1659
+func Fn1659(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1628 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1628
-func Fn1628(m *base.Module, l0 int32) int32
+//go:linkname Fn1662 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1662
+func Fn1662(m *base.Module)
 
-//go:linkname Fn1629 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1629
-func Fn1629(m *base.Module, l0 int32)
+//go:linkname Fn1663 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1663
+func Fn1663(m *base.Module)
 
-//go:linkname Fn1635 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1635
-func Fn1635(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+//go:linkname Fn1664 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1664
+func Fn1664(m *base.Module, l0 int32)
 
-//go:linkname Fn1636 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1636
-func Fn1636(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1665 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1665
+func Fn1665(m *base.Module, l0 int32)
 
-//go:linkname Fn1637 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1637
-func Fn1637(m *base.Module, l0 int32)
+//go:linkname Fn1666 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1666
+func Fn1666(m *base.Module) int32
 
-//go:linkname Fn1638 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1638
-func Fn1638(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1667 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1667
+func Fn1667(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1668 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1668
+func Fn1668(m *base.Module)
 
 //go:linkname Fn1669 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1669
-func Fn1669(m *base.Module, l0 int32, l1 int32) int32
+func Fn1669(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn1670 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1670
+func Fn1670(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1671 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1671
+func Fn1671(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1672 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1672
-func Fn1672(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+func Fn1672(m *base.Module, l0 int32)
 
-//go:linkname Fn1674 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1674
-func Fn1674(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1673 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1673
+func Fn1673(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1675 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1675
-func Fn1675(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
+//go:linkname Fn1678 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1678
+func Fn1678(m *base.Module, l0 int32)
 
-//go:linkname Fn1680 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1680
-func Fn1680(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1679 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1679
+func Fn1679(m *base.Module, l0 int32)
 
-//go:linkname Fn1681 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1681
-func Fn1681(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn1683 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1683
+func Fn1683(m *base.Module, l0 int32)
+
+//go:linkname Fn1684 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1684
+func Fn1684(m *base.Module, l0 int32)
+
+//go:linkname Fn1686 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1686
+func Fn1686(m *base.Module, l0 int32)
+
+//go:linkname Fn1687 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1687
+func Fn1687(m *base.Module, l0 int32)
+
+//go:linkname Fn1693 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1693
+func Fn1693(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1697 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1697
+func Fn1697(m *base.Module)
+
+//go:linkname Fn1701 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1701
+func Fn1701(m *base.Module) int32
+
+//go:linkname Fn1707 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1707
+func Fn1707(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1708 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1708
+func Fn1708(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn1711 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1711
+func Fn1711(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn1712 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1712
+func Fn1712(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1713 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1713
+func Fn1713(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1716 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1716
+func Fn1716(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1718 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1718
+func Fn1718(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1719 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1719
+func Fn1719(m *base.Module) int32
+
+//go:linkname Fn1720 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1720
+func Fn1720(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1721 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1721
+func Fn1721(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn1722 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1722
+func Fn1722(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1723 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1723
+func Fn1723(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1724 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1724
-func Fn1724(m *base.Module, l0 int32) int32
+func Fn1724(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1727 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1727
-func Fn1727(m *base.Module, l0 int32) int32
+//go:linkname Fn1725 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1725
+func Fn1725(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn1726 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1726
+func Fn1726(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1728 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1728
-func Fn1728(m *base.Module, l0 int32) int32
+func Fn1728(m *base.Module, l0 int32, l1 int32)
 
 //go:linkname Fn1729 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1729
-func Fn1729(m *base.Module, l0 int32) int32
+func Fn1729(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
 
 //go:linkname Fn1730 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1730
-func Fn1730(m *base.Module, l0 int32)
+func Fn1730(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
 //go:linkname Fn1732 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1732
-func Fn1732(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+func Fn1732(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1735 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1735
-func Fn1735(m *base.Module, l0 int32)
+//go:linkname Fn1733 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1733
+func Fn1733(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1741 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1741
-func Fn1741(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+//go:linkname Fn1734 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1734
+func Fn1734(m *base.Module, l0 int32, l1 float64)
+
+//go:linkname Fn1740 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1740
+func Fn1740(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1744 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1744
-func Fn1744(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+func Fn1744(m *base.Module, l0 int32)
 
 //go:linkname Fn1745 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1745
-func Fn1745(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn1747 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1747
-func Fn1747(m *base.Module, l0 int32) float64
-
-//go:linkname Fn1750 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1750
-func Fn1750(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1751 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1751
-func Fn1751(m *base.Module, l0 int32) int32
-
-//go:linkname Fn1752 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1752
-func Fn1752(m *base.Module, l0 int32) int32
+func Fn1745(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1754 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1754
-func Fn1754(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1754(m *base.Module, l0 int32, l1 int32) float64
+
+//go:linkname Fn1755 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1755
+func Fn1755(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1756 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1756
+func Fn1756(m *base.Module, l0 int32) int32
 
 //go:linkname Fn1757 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1757
-func Fn1757(m *base.Module, l0 int32)
-
-//go:linkname Fn1758 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1758
-func Fn1758(m *base.Module, l0 int32, l1 int32)
+func Fn1757(m *base.Module, l0 int32) int32
 
 //go:linkname Fn1759 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1759
-func Fn1759(m *base.Module, l0 int32)
+func Fn1759(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn1760 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1760
-func Fn1760(m *base.Module, l0 int32)
-
-//go:linkname Fn1761 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1761
-func Fn1761(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+func Fn1760(m *base.Module, l0 int32, l1 int32, l2 int32)
 
 //go:linkname Fn1762 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1762
-func Fn1762(m *base.Module, l0 int32, l1 int32) int32
+func Fn1762(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1764 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1764
-func Fn1764(m *base.Module, l0 int32) int32
+//go:linkname Fn1763 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1763
+func Fn1763(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1769 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1769
-func Fn1769(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn1765 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1765
+func Fn1765(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1771 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1771
-func Fn1771(m *base.Module, l0 int32)
+//go:linkname Fn1766 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1766
+func Fn1766(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1772 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1772
-func Fn1772(m *base.Module, l0 int32) int32
+//go:linkname Fn1767 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1767
+func Fn1767(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1778 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1778
-func Fn1778(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1775 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1775
+func Fn1775(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1779 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1779
-func Fn1779(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1777 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1777
+func Fn1777(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1799 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1799
-func Fn1799(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1784 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1784
+func Fn1784(m *base.Module, l0 int32)
+
+//go:linkname Fn1786 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1786
+func Fn1786(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1790 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1790
+func Fn1790(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn1791 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1791
+func Fn1791(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1792 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1792
+func Fn1792(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+
+//go:linkname Fn1793 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1793
+func Fn1793(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn1794 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1794
+func Fn1794(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1796 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1796
+func Fn1796(m *base.Module, l0 int32)
+
+//go:linkname Fn1798 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1798
+func Fn1798(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1800 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1800
+func Fn1800(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn1802 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1802
+func Fn1802(m *base.Module, l0 int32) int32
 
 //go:linkname Fn1804 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1804
-func Fn1804(m *base.Module, l0 int32)
+func Fn1804(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1809 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1809
-func Fn1809(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1806 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1806
+func Fn1806(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1813 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1813
-func Fn1813(m *base.Module, l0 int32)
+//go:linkname Fn1810 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1810
+func Fn1810(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn1817 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1817
-func Fn1817(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1812 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1812
+func Fn1812(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn1818 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1818
+func Fn1818(m *base.Module, l0 int32)
+
+//go:linkname Fn1820 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1820
+func Fn1820(m *base.Module, l0 int32)
+
+//go:linkname Fn1821 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1821
+func Fn1821(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1822 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1822
-func Fn1822(m *base.Module) int32
+func Fn1822(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1824 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1824
 func Fn1824(m *base.Module, l0 int32, l1 int32) int32
 
 //go:linkname Fn1825 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1825
-func Fn1825(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
+func Fn1825(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1828 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1828
-func Fn1828(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn1826 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1826
+func Fn1826(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1829 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1829
-func Fn1829(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn1832 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1832
+func Fn1832(m *base.Module, l0 int32) int32
 
-//go:linkname Fn1834 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1834
-func Fn1834(m *base.Module, l0 int32) int32
+//go:linkname Fn1835 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1835
+func Fn1835(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn1836 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1836
-func Fn1836(m *base.Module, l0 int32) int32
+//go:linkname Fn1837 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1837
+func Fn1837(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn1840 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1840
+func Fn1840(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn1849 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1849
+func Fn1849(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1853 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1853
+func Fn1853(m *base.Module, l0 int32) int32
+
+//go:linkname Fn1857 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1857
+func Fn1857(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1861 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1861
+func Fn1861(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+
+//go:linkname Fn1865 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1865
+func Fn1865(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn1868 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1868
+func Fn1868(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+
+//go:linkname Fn1869 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1869
+func Fn1869(m *base.Module, l0 int32, l1 int32, l2 int32)
+
+//go:linkname Fn1871 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1871
+func Fn1871(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn1880 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1880
+func Fn1880(m *base.Module, l0 int32)
+
+//go:linkname Fn1886 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1886
+func Fn1886(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+
+//go:linkname Fn1893 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1893
+func Fn1893(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn1901 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1901
+func Fn1901(m *base.Module, l0 int32, l1 int32)
+
+//go:linkname Fn1903 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1903
+func Fn1903(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+
+//go:linkname Fn1924 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1924
+func Fn1924(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn1928 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1928
+func Fn1928(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
 
 //go:linkname Fn1934 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1934
-func Fn1934(m *base.Module, l0 int32, l1 int32, l2 int32)
+func Fn1934(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1935 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1935
-func Fn1935(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1936 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1936
+func Fn1936(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn1953 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1953
-func Fn1953(m *base.Module) int32
+//go:linkname Fn1941 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1941
+func Fn1941(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32
+
+//go:linkname Fn1944 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1944
+func Fn1944(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+
+//go:linkname Fn1946 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1946
+func Fn1946(m *base.Module, l0 int32, l1 int32) int32
+
+//go:linkname Fn1957 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1957
+func Fn1957(m *base.Module, l0 int32) int32
 
 //go:linkname Fn1958 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1958
-func Fn1958(m *base.Module, l0 int32)
+func Fn1958(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn1963 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1963
-func Fn1963(m *base.Module, l0 int32) int32
+//go:linkname Fn1959 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1959
+func Fn1959(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1967 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1967
-func Fn1967(m *base.Module, l0 int32)
+//go:linkname Fn1960 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1960
+func Fn1960(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn1996 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1996
-func Fn1996(m *base.Module, l0 int32) int32
+//go:linkname Fn1961 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1961
+func Fn1961(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2081 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2081
-func Fn2081(m *base.Module, l0 int32) int32
+//go:linkname Fn1966 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1966
+func Fn1966(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2126 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2126
-func Fn2126(m *base.Module, l0 int32)
+//go:linkname Fn1969 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1969
+func Fn1969(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2138 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2138
-func Fn2138(m *base.Module, l0 int32)
+//go:linkname Fn1971 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1971
+func Fn1971(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2139 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2139
-func Fn2139(m *base.Module, l0 int32)
+//go:linkname Fn1972 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1972
+func Fn1972(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2140 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2140
-func Fn2140(m *base.Module, l0 int32)
+//go:linkname Fn1979 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1979
+func Fn1979(m *base.Module, l0 int32)
 
-//go:linkname Fn2141 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2141
-func Fn2141(m *base.Module, l0 int32)
+//go:linkname Fn1981 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1981
+func Fn1981(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2142 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2142
-func Fn2142(m *base.Module, l0 int32)
+//go:linkname Fn1982 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1982
+func Fn1982(m *base.Module)
 
-//go:linkname Fn2145 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2145
-func Fn2145(m *base.Module, l0 int32)
+//go:linkname Fn1985 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1985
+func Fn1985(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn2147 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2147
-func Fn2147(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn1990 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1990
+func Fn1990(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn2153 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2153
-func Fn2153(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn1992 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn1992
+func Fn1992(m *base.Module, l0 int32, l1 int32, l2 int32)
 
-//go:linkname Fn2190 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2190
-func Fn2190(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn2004 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2004
+func Fn2004(m *base.Module, l0 int32)
 
-//go:linkname Fn2229 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2229
-func Fn2229(m *base.Module, l0 int32) int32
+//go:linkname Fn2005 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2005
+func Fn2005(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) int32
 
-//go:linkname Fn2262 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2262
-func Fn2262(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2006 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2006
+func Fn2006(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2274 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2274
-func Fn2274(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2010 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2010
+func Fn2010(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2282 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2282
-func Fn2282(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2013 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2013
+func Fn2013(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2331 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2331
-func Fn2331(m *base.Module, l0 int32)
+//go:linkname Fn2014 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2014
+func Fn2014(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2411 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2411
-func Fn2411(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
+//go:linkname Fn2017 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2017
+func Fn2017(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2418 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2418
-func Fn2418(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
+//go:linkname Fn2020 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2020
+func Fn2020(m *base.Module) int32
 
-//go:linkname Fn2421 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2421
-func Fn2421(m *base.Module, l0 int32) int32
+//go:linkname Fn2043 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2043
+func Fn2043(m *base.Module, l0 int32, l1 int64, l2 int32)
 
-//go:linkname Fn2460 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2460
-func Fn2460(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32) int32
+//go:linkname Fn2061 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2061
+func Fn2061(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2466 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2466
-func Fn2466(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2062 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2062
+func Fn2062(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
 
-//go:linkname Fn2492 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2492
-func Fn2492(m *base.Module, l0 int32) int32
+//go:linkname Fn2065 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2065
+func Fn2065(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2496 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2496
-func Fn2496(m *base.Module) int32
+//go:linkname Fn2078 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2078
+func Fn2078(m *base.Module)
 
-//go:linkname Fn2501 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2501
-func Fn2501(m *base.Module, l0 int32, l1 int32) int32
+//go:linkname Fn2085 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2085
+func Fn2085(m *base.Module, l0 int32)
 
-//go:linkname Fn2537 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2537
-func Fn2537(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
+//go:linkname Fn2090 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2090
+func Fn2090(m *base.Module, l0 int32, l1 int32)
 
-//go:linkname Fn2581 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2581
-func Fn2581(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2110 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2110
+func Fn2110(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2582 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2582
-func Fn2582(m *base.Module, l0 int32, l1 int32, l2 int32) int32
+//go:linkname Fn2113 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2113
+func Fn2113(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2583 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2583
-func Fn2583(m *base.Module, l0 int32) int32
+//go:linkname Fn2127 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2127
+func Fn2127(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2585 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2585
-func Fn2585(m *base.Module) int32
+//go:linkname Fn2154 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2154
+func Fn2154(m *base.Module, l0 int32, l1 int32, l2 int32) int32
 
-//go:linkname Fn2586 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2586
-func Fn2586(m *base.Module)
+//go:linkname Fn2157 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2157
+func Fn2157(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2587 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2587
-func Fn2587(m *base.Module)
+//go:linkname Fn2169 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2169
+func Fn2169(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 
-//go:linkname Fn2588 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2588
-func Fn2588(m *base.Module, l0 int32)
+//go:linkname Fn2175 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2175
+func Fn2175(m *base.Module, l0 int32) int32
 
-//go:linkname Fn2589 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2589
-func Fn2589(m *base.Module, l0 int32)
+//go:linkname Fn2176 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2176
+func Fn2176(m *base.Module, l0 int32)
 
-//go:linkname Fn2590 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2590
-func Fn2590(m *base.Module) int32
+//go:linkname Fn2178 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2178
+func Fn2178(m *base.Module, l0 int32, l1 int32) int32
 
-//go:linkname Fn2591 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2591
-func Fn2591(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2592 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2592
-func Fn2592(m *base.Module)
-
-//go:linkname Fn2593 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2593
-func Fn2593(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2594 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2594
-func Fn2594(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2595 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2595
-func Fn2595(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2596 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2596
-func Fn2596(m *base.Module, l0 int32)
-
-//go:linkname Fn2597 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2597
-func Fn2597(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2602 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2602
-func Fn2602(m *base.Module, l0 int32)
-
-//go:linkname Fn2603 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2603
-func Fn2603(m *base.Module, l0 int32)
-
-//go:linkname Fn2604 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2604
-func Fn2604(m *base.Module, l0 int32)
-
-//go:linkname Fn2607 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2607
-func Fn2607(m *base.Module, l0 int32)
-
-//go:linkname Fn2608 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2608
-func Fn2608(m *base.Module, l0 int32)
-
-//go:linkname Fn2610 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2610
-func Fn2610(m *base.Module, l0 int32)
-
-//go:linkname Fn2611 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2611
-func Fn2611(m *base.Module, l0 int32)
-
-//go:linkname Fn2617 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2617
-func Fn2617(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2618 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2618
-func Fn2618(m *base.Module)
-
-//go:linkname Fn2621 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2621
-func Fn2621(m *base.Module)
-
-//go:linkname Fn2625 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2625
-func Fn2625(m *base.Module) int32
-
-//go:linkname Fn2631 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2631
-func Fn2631(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2632 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2632
-func Fn2632(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2633 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2633
-func Fn2633(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2635 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2635
-func Fn2635(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2636 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2636
-func Fn2636(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2637 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2637
-func Fn2637(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2640 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2640
-func Fn2640(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2641 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2641
-func Fn2641(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2642 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2642
-func Fn2642(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2643 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2643
-func Fn2643(m *base.Module) int32
-
-//go:linkname Fn2644 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2644
-func Fn2644(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2645 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2645
-func Fn2645(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2646 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2646
-func Fn2646(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2647 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2647
-func Fn2647(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2648 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2648
-func Fn2648(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2649 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2649
-func Fn2649(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2650 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2650
-func Fn2650(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2651 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2651
-func Fn2651(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2652 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2652
-func Fn2652(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2653 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2653
-func Fn2653(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn2654 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2654
-func Fn2654(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
-
-//go:linkname Fn2656 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2656
-func Fn2656(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2657 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2657
-func Fn2657(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2658 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2658
-func Fn2658(m *base.Module, l0 int32, l1 float64)
-
-//go:linkname Fn2664 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2664
-func Fn2664(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2668 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2668
-func Fn2668(m *base.Module, l0 int32)
-
-//go:linkname Fn2669 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2669
-func Fn2669(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2672 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2672
-func Fn2672(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2674 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2674
-func Fn2674(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
-
-//go:linkname Fn2677 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2677
-func Fn2677(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2678 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2678
-func Fn2678(m *base.Module, l0 int32, l1 int32) float64
-
-//go:linkname Fn2679 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2679
-func Fn2679(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2680 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2680
-func Fn2680(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2681 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2681
-func Fn2681(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2683 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2683
-func Fn2683(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2684 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2684
-func Fn2684(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2688 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2688
-func Fn2688(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2689 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2689
-func Fn2689(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2690 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2690
-func Fn2690(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2691 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2691
-func Fn2691(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2695 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2695
-func Fn2695(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn2696 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2696
-func Fn2696(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2697 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2697
-func Fn2697(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn2700 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2700
-func Fn2700(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2701 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2701
-func Fn2701(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2710 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2710
-func Fn2710(m *base.Module, l0 int32)
-
-//go:linkname Fn2711 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2711
-func Fn2711(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2712 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2712
-func Fn2712(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2714 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2714
-func Fn2714(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2716 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2716
-func Fn2716(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn2717 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2717
-func Fn2717(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2718 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2718
-func Fn2718(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn2719 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2719
-func Fn2719(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2720 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2720
-func Fn2720(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2721 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2721
-func Fn2721(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2722 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2722
-func Fn2722(m *base.Module, l0 int32)
-
-//go:linkname Fn2723 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2723
-func Fn2723(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2725 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2725
-func Fn2725(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2726 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2726
-func Fn2726(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2727 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2727
-func Fn2727(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2729 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2729
-func Fn2729(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2731 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2731
-func Fn2731(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2732 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2732
-func Fn2732(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2733 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2733
-func Fn2733(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn2737 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2737
-func Fn2737(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2739 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2739
-func Fn2739(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2748 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2748
-func Fn2748(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2749 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2749
-func Fn2749(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2750 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2750
-func Fn2750(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2751 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2751
-func Fn2751(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2752 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2752
-func Fn2752(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2753 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2753
-func Fn2753(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2759 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2759
-func Fn2759(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2761 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2761
-func Fn2761(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2762 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2762
-func Fn2762(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2765 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2765
-func Fn2765(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn2768 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2768
-func Fn2768(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2769 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2769
-func Fn2769(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2773 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2773
-func Fn2773(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
-
-//go:linkname Fn2782 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2782
-func Fn2782(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2785 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2785
-func Fn2785(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2786 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2786
-func Fn2786(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2787 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2787
-func Fn2787(m *base.Module, l0 int32)
-
-//go:linkname Fn2789 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2789
-func Fn2789(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2796 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2796
-func Fn2796(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
-
-//go:linkname Fn2801 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2801
-func Fn2801(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2811 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2811
-func Fn2811(m *base.Module, l0 int32)
-
-//go:linkname Fn2835 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2835
-func Fn2835(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2836 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2836
-func Fn2836(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2841 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2841
-func Fn2841(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn2857 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2857
-func Fn2857(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2859 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2859
-func Fn2859(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
-
-//go:linkname Fn2860 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2860
-func Fn2860(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2863 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2863
-func Fn2863(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2865 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2865
-func Fn2865(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2866 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2866
-func Fn2866(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn2867 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2867
-func Fn2867(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn2870 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2870
-func Fn2870(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2879 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2879
-func Fn2879(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2882 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2882
-func Fn2882(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2887 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2887
-func Fn2887(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn2888 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2888
-func Fn2888(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn2890 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2890
-func Fn2890(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2891 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2891
-func Fn2891(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2892 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2892
-func Fn2892(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2893 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2893
-func Fn2893(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2894 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2894
-func Fn2894(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2902 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2902
-func Fn2902(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2904 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2904
-func Fn2904(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2905 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2905
-func Fn2905(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2906 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2906
-func Fn2906(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2908 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2908
-func Fn2908(m *base.Module, l0 int32)
-
-//go:linkname Fn2909 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2909
-func Fn2909(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2910 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2910
-func Fn2910(m *base.Module)
-
-//go:linkname Fn2912 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2912
-func Fn2912(m *base.Module, l0 int32)
-
-//go:linkname Fn2914 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2914
-func Fn2914(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2915 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2915
-func Fn2915(m *base.Module)
-
-//go:linkname Fn2917 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2917
-func Fn2917(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2918 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2918
-func Fn2918(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2922 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2922
-func Fn2922(m *base.Module, l0 int32, l1 int32)
-
-//go:linkname Fn2923 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2923
-func Fn2923(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2925 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2925
-func Fn2925(m *base.Module, l0 int32, l1 int32, l2 int32)
-
-//go:linkname Fn2934 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2934
-func Fn2934(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2940 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2940
-func Fn2940(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn2944 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2944
-func Fn2944(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2945 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2945
-func Fn2945(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2946 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2946
-func Fn2946(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32
-
-//go:linkname Fn2947 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2947
-func Fn2947(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2948 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2948
-func Fn2948(m *base.Module, l0 int32) int32
-
-//go:linkname Fn2951 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2951
-func Fn2951(m *base.Module, l0 int32, l1 int32) int32
-
-//go:linkname Fn2990 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2990
-func Fn2990(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) int32
-
-//go:linkname Fn3033 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3033
-func Fn3033(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32
-
-//go:linkname Fn3088 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3088
-func Fn3088(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-
-//go:linkname Fn3273 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3273
-func Fn3273(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn3276 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3276
-func Fn3276(m *base.Module, l0 int32, l1 int32, l2 int32) int32
-
-//go:linkname Fn3293 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3293
-func Fn3293(m *base.Module, l0 float64, l1 int32) int32
-
-//go:linkname Fn3378 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3378
-func Fn3378(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
-
-//go:linkname Fn3383 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3383
-func Fn3383(m *base.Module, l0 int32, l1 int32) float64
-
-//go:linkname Fn3385 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3385
-func Fn3385(m *base.Module, l0 int32) int32
-
-//go:linkname Fn3410 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn3410
-func Fn3410(m *base.Module, l0 int32) int32
+//go:linkname Fn2185 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn2185
+func Fn2185(m *base.Module, l0 int32) int32

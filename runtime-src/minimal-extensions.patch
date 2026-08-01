@@ -1,0 +1,29 @@
+diff --git a/scripts/wasi-configure.sh b/scripts/wasi-configure.sh
+index 7b28e49..4e01189 100755
+--- a/scripts/wasi-configure.sh
++++ b/scripts/wasi-configure.sh
+@@ -71,18 +71,9 @@
+-# --- XS extension policy (docs/xs-modules.md), in config.sh directory form ----
+-# usedl=undef makes every XS extension static, so `extensions` == what we link
+-# into perl.wasm. Everything meaningful under wasi is IN; OS-specific /
+-# external-lib / SysV-IPC / mmap / syslog / threads / test-only modules are OUT.
+-# NOTE on PerlIO::scalar: it is deliberately NOT in this XS list. In 5.42 it has
+-# no .xs — the in-memory scalar-filehandle layer lives in the core perlio.c —
+-# so it is a PURE-PERL module (just scalar.pm) carried by nonxs_ext, and the
+-# native nonxs list already includes it. perl.cc can still capture STDOUT via
+-# `open $fh,'>',\$buf`, which the built-in scalar layer handles without the .pm.
+-STATIC_EXT="attributes B Compress/Raw/Bzip2 Compress/Raw/Zlib Cwd Data/Dumper \
+-Devel/Peek Digest/MD5 Digest/SHA Encode Fcntl File/DosGlob File/Glob \
+-Filter/Util/Call Hash/Util Hash/Util/FieldHash I18N/Langinfo IO List/Util \
+-Math/BigInt/FastCalc MIME/Base64 Opcode POSIX PerlIO/encoding \
+-PerlIO/via SDBM_File Socket Storable Sys/Hostname Time/Piece \
+-Unicode/Collate Unicode/Normalize mro re"
++# --- XS extension policy ---------------------------------------------------
++# go-p5-regexp calls Perl's core regcomp/regexec API directly and does not
++# expose eval or module loading. Do not statically link optional XS extensions.
++# DynaLoader's no-op bootstrap is built by Perl separately and remains available
++# to the embedding xs_init callback even though dynamic loading is disabled.
++STATIC_EXT=""
+ # Time/HiRes is EXCLUDED: wasi's clockid_t is `const struct __clockid *` (a
+ # struct pointer, with CLOCK_REALTIME = &_CLOCK_REALTIME), but Time::HiRes moves
+ # clock ids through Perl as integers (IV), so clock_gettime/clock_getres are
