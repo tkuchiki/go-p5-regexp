@@ -1,0 +1,17 @@
+--- a/Makefile
++++ b/Makefile
+@@ -46,7 +46,7 @@ WASMIFY_PIPELINE = \
+-	wasmify gen-proto && \
+-	$(BUILD_ENV) wasmify wasm-build --optimize --non-interactive && \
+-	rm -rf build && \
+-	buf generate && \
+-	make bundle-gomod
+-# `rm -rf build` so `buf generate` writes the wasm2go bundle into a CLEAN tree:
+-# protoc-gen-wasmify-go overwrites the files it emits but never deletes stale
++	wasmify gen-proto && \
++	$(BUILD_ENV) wasmify wasm-build --optimize --non-interactive && \
++	rm -rf build && \
++	buf generate --timeout 30m && \
++	make bundle-gomod
++# `rm -rf build` so `buf generate` writes the wasm2go bundle into a CLEAN tree:
++# protoc-gen-wasmify-go overwrites the files it emits but never deletes stale

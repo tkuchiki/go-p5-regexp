@@ -1,0 +1,12 @@
+version: v2
+inputs:
+  - directory: .
+    paths:
+      - proto/perl.proto
+plugins:
+  - local: protoc-gen-wasmify-go
+    out: build/wasm2go
+    opt:
+      - module=github.com/tkuchiki/go-p5-regexp/internal/p5runtime
+      - runtime=wasm2go
+      - wasm=.wasmify/wasm-build/output/perl.wasm

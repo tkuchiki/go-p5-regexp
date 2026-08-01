@@ -1,0 +1,19 @@
+--- a/perl.go
++++ b/perl.go
+@@ -556,7 +556,9 @@ func initModule() (retErr error) {
+-	m := &Module{}
+-	env := envStubs{m: m}
+-	m.g = wasm2go.New(env)
+-	// Set globalModule eagerly so the rest of the API can run even if
+-	// _initialize panics partway through C++ static-initializer code.
+-	globalModule = m
+-	defer func() {
++	m := &Module{}
++	env := envStubs{m: m}
++	wasi := base.DefaultWASI()
++	wasi.SetEnv([]string{"LC_ALL=C"})
++	m.g = wasm2go.NewWithWASI(wasi, env)
++	// Set globalModule eagerly so the rest of the API can run even if
++	// _initialize panics partway through C++ static-initializer code.
++	globalModule = m
++	defer func() {
