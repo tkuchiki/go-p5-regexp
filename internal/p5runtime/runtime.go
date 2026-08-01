@@ -31,7 +31,7 @@ func interpreterHandle() (uint64, error) {
 		if state.err != nil {
 			return
 		}
-		state.h, state.err = PerlNew("")
+		state.h, state.err = PerlNew()
 		if state.err == nil && state.h == 0 {
 			state.err = fmt.Errorf("perl_new returned zero")
 		}
@@ -50,7 +50,7 @@ func Compile(pattern string) (uint64, error) {
 	buf = pbAppendUint64(buf, 1, h)
 	buf = pbAppendString(buf, 2, pattern)
 	buf = pbAppendUint64(buf, 3, uint64(len(pattern)))
-	resp, err := module().invoke(0, 4, buf, wasm2go.Inv_0_4)
+	resp, err := module().invoke(0, 1, buf, wasm2go.Inv_0_1)
 	if err != nil {
 		return 0, err
 	}
@@ -84,7 +84,7 @@ func Exec(regexH uint64, subject string, start int) ([]int, bool, error) {
 	buf = pbAppendString(buf, 3, subject)
 	buf = pbAppendUint64(buf, 4, uint64(len(subject)))
 	buf = pbAppendUint64(buf, 5, uint64(start))
-	resp, err := module().invoke(0, 5, buf, wasm2go.Inv_0_5)
+	resp, err := module().invoke(0, 2, buf, wasm2go.Inv_0_2)
 	if err != nil {
 		return nil, false, err
 	}
@@ -126,7 +126,7 @@ func Free(regexH uint64) error {
 	buf := pbNewBuf()
 	buf = pbAppendUint64(buf, 1, h)
 	buf = pbAppendUint64(buf, 2, regexH)
-	resp, err := module().invoke(0, 6, buf, wasm2go.Inv_0_6)
+	resp, err := module().invoke(0, 3, buf, wasm2go.Inv_0_3)
 	if err != nil {
 		return err
 	}

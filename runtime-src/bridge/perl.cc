@@ -1,8 +1,7 @@
 /* perl.cc — Perl embedding bridge (implements pl.h) for wasm32-wasi + Go.
  *
- * This is the wasmify CustomBridgeSource: it wraps libperl.a (+ the statically
- * linked XS extensions) behind the tiny pl.h surface (perl_new / perl_eval /
- * perl_close / perl_interrupt_addr) that the generator exports to Go.
+ * This is the wasmify CustomBridgeSource: it wraps libperl.a behind the
+ * regex-only pl.h surface that the generator exports to Go.
  *
  * Layering note on headers: our public API lives in "pl.h" (NOT perl.h) so it
  * does not collide with Perl's own <perl.h>, which we pull in below. The bridge
@@ -17,57 +16,20 @@
 #include "pl.h"
 
 extern "C" {
-#include <EXTERN.h>
-#include <perl.h>
-#include <XSUB.h>
+#include "perl5/EXTERN.h"
+#include "perl5/perl.h"
+#include "perl5/XSUB.h"
 }
 
 #include <cstdint>
-#include <cstdio>
 #include <string>
 
 /* ---- static extension bootstraps ----------------------------------------
- * Mirrors the xs_init generated into perlmain.c by ExtUtils::Miniperl from the
- * static_ext list. KEEP IN SYNC with STATIC_EXT in scripts/wasi-configure.sh:
- * one boot_<Pkg> per statically linked XS extension. Each boot_* symbol lives
- * in the corresponding lib/auto/<Mod>/<Mod>.a archive, resolved at the
- * perl.wasm link. DynaLoader is the special first entry. */
+ * The regex-only build has no optional static XS extensions. DynaLoader's
+ * no-op static bootstrap is still registered because perl_parse expects the
+ * embedding xs_init callback to provide it. */
 extern "C" {
 void boot_DynaLoader(pTHX_ CV *cv);
-void boot_attributes(pTHX_ CV *cv);
-void boot_B(pTHX_ CV *cv);
-void boot_Compress__Raw__Bzip2(pTHX_ CV *cv);
-void boot_Compress__Raw__Zlib(pTHX_ CV *cv);
-void boot_Cwd(pTHX_ CV *cv);
-void boot_Data__Dumper(pTHX_ CV *cv);
-void boot_Devel__Peek(pTHX_ CV *cv);
-void boot_Digest__MD5(pTHX_ CV *cv);
-void boot_Digest__SHA(pTHX_ CV *cv);
-void boot_Encode(pTHX_ CV *cv);
-void boot_Fcntl(pTHX_ CV *cv);
-void boot_File__DosGlob(pTHX_ CV *cv);
-void boot_File__Glob(pTHX_ CV *cv);
-void boot_Filter__Util__Call(pTHX_ CV *cv);
-void boot_Hash__Util(pTHX_ CV *cv);
-void boot_Hash__Util__FieldHash(pTHX_ CV *cv);
-void boot_I18N__Langinfo(pTHX_ CV *cv);
-void boot_IO(pTHX_ CV *cv);
-void boot_List__Util(pTHX_ CV *cv);
-void boot_Math__BigInt__FastCalc(pTHX_ CV *cv);
-void boot_MIME__Base64(pTHX_ CV *cv);
-void boot_Opcode(pTHX_ CV *cv);
-void boot_POSIX(pTHX_ CV *cv);
-void boot_PerlIO__encoding(pTHX_ CV *cv);
-void boot_PerlIO__via(pTHX_ CV *cv);
-void boot_SDBM_File(pTHX_ CV *cv);
-void boot_Socket(pTHX_ CV *cv);
-void boot_Storable(pTHX_ CV *cv);
-void boot_Sys__Hostname(pTHX_ CV *cv);
-void boot_Time__Piece(pTHX_ CV *cv);
-void boot_Unicode__Collate(pTHX_ CV *cv);
-void boot_Unicode__Normalize(pTHX_ CV *cv);
-void boot_mro(pTHX_ CV *cv);
-void boot_re(pTHX_ CV *cv);
 }
 
 static void xs_init(pTHX) {
@@ -75,69 +37,13 @@ static void xs_init(pTHX) {
     dXSUB_SYS;
     PERL_UNUSED_CONTEXT;
 
-    /* DynaLoader is the special case (bootstraps the loader itself). */
+    /* DynaLoader is the special embedding bootstrap. Dynamic loading remains
+     * disabled in the WASI configuration. */
     newXS("DynaLoader::boot_DynaLoader", boot_DynaLoader, file);
-    newXS("attributes::bootstrap", boot_attributes, file);
-    newXS("B::bootstrap", boot_B, file);
-    newXS("Compress::Raw::Bzip2::bootstrap", boot_Compress__Raw__Bzip2, file);
-    newXS("Compress::Raw::Zlib::bootstrap", boot_Compress__Raw__Zlib, file);
-    newXS("Cwd::bootstrap", boot_Cwd, file);
-    newXS("Data::Dumper::bootstrap", boot_Data__Dumper, file);
-    newXS("Devel::Peek::bootstrap", boot_Devel__Peek, file);
-    newXS("Digest::MD5::bootstrap", boot_Digest__MD5, file);
-    newXS("Digest::SHA::bootstrap", boot_Digest__SHA, file);
-    newXS("Encode::bootstrap", boot_Encode, file);
-    newXS("Fcntl::bootstrap", boot_Fcntl, file);
-    newXS("File::DosGlob::bootstrap", boot_File__DosGlob, file);
-    newXS("File::Glob::bootstrap", boot_File__Glob, file);
-    newXS("Filter::Util::Call::bootstrap", boot_Filter__Util__Call, file);
-    newXS("Hash::Util::bootstrap", boot_Hash__Util, file);
-    newXS("Hash::Util::FieldHash::bootstrap", boot_Hash__Util__FieldHash, file);
-    newXS("I18N::Langinfo::bootstrap", boot_I18N__Langinfo, file);
-    newXS("IO::bootstrap", boot_IO, file);
-    newXS("List::Util::bootstrap", boot_List__Util, file);
-    newXS("Math::BigInt::FastCalc::bootstrap", boot_Math__BigInt__FastCalc, file);
-    newXS("MIME::Base64::bootstrap", boot_MIME__Base64, file);
-    newXS("Opcode::bootstrap", boot_Opcode, file);
-    newXS("POSIX::bootstrap", boot_POSIX, file);
-    newXS("PerlIO::encoding::bootstrap", boot_PerlIO__encoding, file);
-    newXS("PerlIO::via::bootstrap", boot_PerlIO__via, file);
-    newXS("SDBM_File::bootstrap", boot_SDBM_File, file);
-    newXS("Socket::bootstrap", boot_Socket, file);
-    newXS("Storable::bootstrap", boot_Storable, file);
-    newXS("Sys::Hostname::bootstrap", boot_Sys__Hostname, file);
-    newXS("Time::Piece::bootstrap", boot_Time__Piece, file);
-    newXS("Unicode::Collate::bootstrap", boot_Unicode__Collate, file);
-    newXS("Unicode::Normalize::bootstrap", boot_Unicode__Normalize, file);
-    newXS("mro::bootstrap", boot_mro, file);
-    newXS("re::bootstrap", boot_re, file);
 }
 
 /* ---- interpreter state --------------------------------------------------- */
 static PerlInterpreter *g_my_perl = nullptr;
-
-/* Host-writable interrupt flag. The host trips a runaway eval by storing 1 here
- * via a plain linear-memory write (perl_interrupt_addr returns its address); no
- * wasm code runs on the instance. The interruptible run loop clears it and
- * croaks. `volatile` so the compiler always reloads it in the op loop. */
-static volatile uint32_t g_interrupt = 0;
-
-/* PL_runops replacement: checks the interrupt flag on every opcode. When set,
- * Perl_croak longjmps out to the nearest eval trap — for perl_eval that is the
- * `eval $src` inside the wrapper, so the eval returns ok=false with the message
- * in $@, exactly like a Perl-level die. Otherwise identical to
- * Perl_runops_standard (see run.c). */
-static int runops_interruptible(pTHX) {
-    OP *op = PL_op;
-    while ((PL_op = op = op->op_ppaddr(aTHX))) {
-        if (g_interrupt) {
-            g_interrupt = 0;
-            Perl_croak(aTHX_ "Perl execution interrupted");
-        }
-    }
-    PERL_ASYNC_CHECK();
-    return 0;
-}
 
 /* ---- helpers ------------------------------------------------------------- */
 static std::string sv_to_std(pTHX_ SV *sv) {
@@ -147,54 +53,8 @@ static std::string sv_to_std(pTHX_ SV *sv) {
     return std::string(p, static_cast<size_t>(len));
 }
 
-static void json_escape(const std::string &in, std::string &out) {
-    for (unsigned char c : in) {
-        switch (c) {
-        case '"':  out += "\\\""; break;
-        case '\\': out += "\\\\"; break;
-        case '\n': out += "\\n";  break;
-        case '\r': out += "\\r";  break;
-        case '\t': out += "\\t";  break;
-        case '\b': out += "\\b";  break;
-        case '\f': out += "\\f";  break;
-        default:
-            if (c < 0x20) {
-                char buf[8];
-                std::snprintf(buf, sizeof(buf), "\\u%04x", c);
-                out += buf;
-            } else {
-                out += static_cast<char>(c);
-            }
-        }
-    }
-}
-
-static std::string json_field(const char *key, const std::string &val, bool comma) {
-    std::string s = "\"";
-    s += key;
-    s += "\":\"";
-    json_escape(val, s);
-    s += "\"";
-    if (comma) s += ",";
-    return s;
-}
-
-/* The eval wrapper (run via eval_pv): redirect STDOUT/STDERR onto in-memory
- * scalars (the built-in PerlIO scalar layer), string-eval the user source, and
- * stash the result / captured streams / $@ into package globals we read back in
- * C. `local` restores the real STDOUT/STDERR when the block exits. The user
- * source is passed via $main::__plwasm_src (an SV, so no C-string escaping). */
-static const char *EVAL_WRAPPER =
-    "$main::__plwasm_out = ''; $main::__plwasm_err = '';"
-    "{ local(*STDOUT, *STDERR);"
-    "  open(STDOUT, '>', \\$main::__plwasm_out);"
-    "  open(STDERR, '>', \\$main::__plwasm_err);"
-    "  $main::__plwasm_result = eval $main::__plwasm_src;"
-    "  $main::__plwasm_errsv = $@;"
-    "}";
-
 /* ---- public API (pl.h) --------------------------------------------------- */
-uint64_t perl_new(const char *lib_dir) {
+uint64_t perl_new() {
     if (g_my_perl) return 0; /* one interpreter per instance */
 
     /* Pin the C locale before the interpreter initialises its own. wasi-libc's
@@ -221,16 +81,10 @@ uint64_t perl_new(const char *lib_dir) {
     perl_construct(g_my_perl);
     PL_exit_flags |= PERL_EXIT_DESTRUCT_END;
 
-    /* Bootstrap args: perl [-I<lib_dir>] -e 0 — parse an empty program so the
-     * interpreter is ready to eval, prepending lib_dir to @INC when given. */
-    std::string incarg;
-    const char *argv[5];
+    /* Parse an empty program so the interpreter is ready to compile regexes. */
+    const char *argv[4];
     int argc = 0;
     argv[argc++] = "perl";
-    if (lib_dir && *lib_dir) {
-        incarg = std::string("-I") + lib_dir;
-        argv[argc++] = incarg.c_str();
-    }
     argv[argc++] = "-e";
     argv[argc++] = "0";
     argv[argc] = nullptr;
@@ -243,58 +97,7 @@ uint64_t perl_new(const char *lib_dir) {
     }
     perl_run(g_my_perl); /* runs the empty program; leaves the interp live */
 
-    /* Install the interruptible run loop AFTER parse/run so the bootstrap
-     * itself is never interrupted. */
-    PL_runops = runops_interruptible;
-    g_interrupt = 0;
-
     return 1; /* opaque handle */
-}
-
-std::string perl_eval(uint64_t h, const char *src) {
-    if (!g_my_perl || h == 0) {
-        return std::string("{\"ok\":false,\"result\":\"\",\"stdout\":\"\","
-                           "\"stderr\":\"\",\"error\":\"no interpreter\"}");
-    }
-    PERL_SET_CONTEXT(g_my_perl);
-    dTHX;
-
-    /* Feed the source in as an SV (no C-string escaping needed) and clear the
-     * previous result/error slots. */
-    sv_setpv(get_sv("main::__plwasm_src", GV_ADD), src ? src : "");
-    sv_setsv(get_sv("main::__plwasm_result", GV_ADD), &PL_sv_undef);
-    sv_setpvs(get_sv("main::__plwasm_errsv", GV_ADD), "");
-
-    /* Run the wrapper without letting it croak (croak_on_error = FALSE); any
-     * die from the user code is captured into __plwasm_errsv by the wrapper. */
-    eval_pv(EVAL_WRAPPER, FALSE);
-
-    SV *res_sv   = get_sv("main::__plwasm_result", 0);
-    SV *out_sv   = get_sv("main::__plwasm_out", 0);
-    SV *err_sv   = get_sv("main::__plwasm_err", 0);
-    SV *errsv_sv = get_sv("main::__plwasm_errsv", 0);
-
-    bool ok = !(errsv_sv && SvTRUE(errsv_sv));
-    /* If the wrapper itself failed (should not happen), ERRSV carries it. */
-    if (SvTRUE(ERRSV)) {
-        ok = false;
-        errsv_sv = ERRSV;
-    }
-
-    std::string result_s = ok ? sv_to_std(aTHX_ res_sv) : std::string();
-    std::string out_s    = sv_to_std(aTHX_ out_sv);
-    std::string err_s    = sv_to_std(aTHX_ err_sv);
-    std::string error_s  = ok ? std::string() : sv_to_std(aTHX_ errsv_sv);
-
-    std::string j = "{\"ok\":";
-    j += ok ? "true" : "false";
-    j += ",";
-    j += json_field("result", result_s, true);
-    j += json_field("stdout", out_s, true);
-    j += json_field("stderr", err_s, true);
-    j += json_field("error", error_s, false);
-    j += "}";
-    return j;
 }
 
 uint64_t perl_regex_compile(uint64_t h, const char *pattern,
@@ -327,43 +130,6 @@ uint64_t perl_regex_compile(uint64_t h, const char *pattern,
         return 0;
     }
     return static_cast<uint64_t>(reinterpret_cast<uintptr_t>(rx));
-}
-
-int32_t perl_regex_match(uint64_t h, uint64_t regex_h,
-                         const char *subject, uint64_t subject_len,
-                         std::string *error) {
-    if (error) error->clear();
-    if (!g_my_perl || h == 0 || regex_h == 0) {
-        if (error) *error = "invalid interpreter or regex handle";
-        return -1;
-    }
-    PERL_SET_CONTEXT(g_my_perl);
-    dTHX;
-
-    REGEXP *rx = reinterpret_cast<REGEXP *>(static_cast<uintptr_t>(regex_h));
-    SV *subject_sv = newSVpvn(subject ? subject : "",
-                              static_cast<STRLEN>(subject_len));
-    STRLEN len = 0;
-    char *begin = SvPV(subject_sv, len);
-    int32_t matched = -1;
-    int jump_status = 0;
-    dJMPENV;
-    JMPENV_PUSH(jump_status);
-    if (jump_status == 0) {
-        matched = CALLREGEXEC(rx, begin, begin + len, begin, 0,
-                              subject_sv, nullptr, 0) ? 1 : 0;
-    }
-    JMPENV_POP;
-    SvREFCNT_dec(subject_sv);
-
-    if (jump_status != 0) {
-        if (error) {
-            *error = SvTRUE(ERRSV) ? sv_to_std(aTHX_ ERRSV)
-                                   : std::string("regex match failed");
-        }
-        return -1;
-    }
-    return matched;
 }
 
 int32_t perl_regex_exec(uint64_t h, uint64_t regex_h,
@@ -426,20 +192,4 @@ void perl_regex_free(uint64_t h, uint64_t regex_h) {
     dTHX;
     REGEXP *rx = reinterpret_cast<REGEXP *>(static_cast<uintptr_t>(regex_h));
     CALLREGFREE(rx);
-}
-
-void perl_close(uint64_t h) {
-    if (!g_my_perl || h == 0) return;
-    PERL_SET_CONTEXT(g_my_perl);
-    PL_perl_destruct_level = 2;
-    perl_destruct(g_my_perl);
-    perl_free(g_my_perl);
-    g_my_perl = nullptr;
-    /* PERL_SYS_TERM is intentionally NOT called here: it is process teardown,
-     * and the instance may create a fresh interpreter afterwards. */
-}
-
-uint32_t perl_interrupt_addr(uint64_t h) {
-    (void)h;
-    return static_cast<uint32_t>(reinterpret_cast<uintptr_t>(&g_interrupt));
 }

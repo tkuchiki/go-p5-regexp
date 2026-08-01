@@ -5,47 +5,35 @@ import (
 	_ "unsafe"
 )
 
+//go:linkname Fn115 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn115
+func Fn115(m *base.Module)
+
+//go:linkname Fn116 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn116
+func Fn116(m *base.Module, l0 int32) int32
+
+//go:linkname Fn117 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn117
+func Fn117(m *base.Module, l0 int32)
+
+//go:linkname Fn118 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn118
+func Fn118(m *base.Module, l0 int32, l1 int32) int64
+
 //go:linkname Fn128 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn128
-func Fn128(m *base.Module)
+func Fn128(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn129 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn129
-func Fn129(m *base.Module, l0 int32) int32
+//go:linkname Fn135 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn135
+func Fn135(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn130 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn130
-func Fn130(m *base.Module, l0 int32)
+//go:linkname Fn136 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn136
+func Fn136(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn131 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn131
-func Fn131(m *base.Module, l0 int32, l1 int32) int64
+//go:linkname Fn137 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn137
+func Fn137(m *base.Module, l0 int32, l1 int32) int64
 
-//go:linkname Fn138 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn138
-func Fn138(m *base.Module, l0 int32, l1 int32) int64
+//go:linkname Fn139 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn139
+func Fn139(m *base.Module) int32
 
-//go:linkname Fn147 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn147
-func Fn147(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn149 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.Fn149
-func Fn149(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn151 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn151
-func Fn151(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn152 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn152
-func Fn152(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn153 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn153
-func Fn153(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn154 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn154
-func Fn154(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn155 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn155
-func Fn155(m *base.Module, l0 int32, l1 int32) int64
-
-//go:linkname Fn157 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn157
-func Fn157(m *base.Module) int32
-
-//go:linkname Fn158 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn158
-func Fn158(m *base.Module)
+//go:linkname Fn140 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.Fn140
+func Fn140(m *base.Module)
 
 //go:linkname InitElemSeg_0_0 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p0.InitElemSeg_0_0
 func InitElemSeg_0_0(m *base.Module)
@@ -55,15 +43,3 @@ func InitElemSeg_1_0(m *base.Module)
 
 //go:linkname InitElemSeg_1_1 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.InitElemSeg_1_1
 func InitElemSeg_1_1(m *base.Module)
-
-//go:linkname InitElemSeg_1_2 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.InitElemSeg_1_2
-func InitElemSeg_1_2(m *base.Module)
-
-//go:linkname InitElemSeg_1_3 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.InitElemSeg_1_3
-func InitElemSeg_1_3(m *base.Module)
-
-//go:linkname InitElemSeg_1_4 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.InitElemSeg_1_4
-func InitElemSeg_1_4(m *base.Module)
-
-//go:linkname InitElemSeg_1_5 github.com/tkuchiki/go-p5-regexp/internal/p5runtime/wasm2go/p1.InitElemSeg_1_5
-func InitElemSeg_1_5(m *base.Module)

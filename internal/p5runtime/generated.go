@@ -664,7 +664,6 @@ func (h envStubs) Alarm(m *base.Module, l0 int32) int32                         
 func (h envStubs) Bind(m *base.Module, l0 int32, l1 int32, l2 int32) int32          { return 0 }
 func (h envStubs) Chown(m *base.Module, l0 int32, l1 int32, l2 int32) int32         { return 0 }
 func (h envStubs) Chroot(m *base.Module, l0 int32) int32                            { return 0 }
-func (h envStubs) Cuserid(m *base.Module, l0 int32) int32                           { return 0 }
 func (h envStubs) Dup(m *base.Module, l0 int32) int32                               { return 0 }
 func (h envStubs) Dup2(m *base.Module, l0 int32, l1 int32) int32                    { return 0 }
 func (h envStubs) Endgrent(m *base.Module)                                          {}
@@ -712,11 +711,8 @@ func (h envStubs) Getsockname(m *base.Module, l0 int32, l1 int32, l2 int32) int3
 func (h envStubs) Getuid(m *base.Module) int32                                      { return 0 }
 func (h envStubs) Kill(m *base.Module, l0 int32, l1 int32) int32                    { return 0 }
 func (h envStubs) Killpg(m *base.Module, l0 int32, l1 int32) int32                  { return 0 }
-func (h envStubs) Lchown(m *base.Module, l0 int32, l1 int32, l2 int32) int32        { return 0 }
 func (h envStubs) Listen(m *base.Module, l0 int32, l1 int32) int32                  { return 0 }
-func (h envStubs) Mkfifo(m *base.Module, l0 int32, l1 int32) int32                  { return 0 }
 func (h envStubs) Mkstemp(m *base.Module, l0 int32) int32                           { return 0 }
-func (h envStubs) Nice(m *base.Module, l0 int32) int32                              { return 0 }
 func (h envStubs) Pause(m *base.Module) int32                                       { return 0 }
 func (h envStubs) Recvfrom(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
 	return 0
@@ -726,7 +722,6 @@ func (h envStubs) Sendto(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32,
 }
 func (h envStubs) Setegid(m *base.Module, l0 int32) int32                         { return 0 }
 func (h envStubs) Seteuid(m *base.Module, l0 int32) int32                         { return 0 }
-func (h envStubs) Setgid(m *base.Module, l0 int32) int32                          { return 0 }
 func (h envStubs) Setgrent(m *base.Module)                                        {}
 func (h envStubs) Setgroups(m *base.Module, l0 int32, l1 int32) int32             { return 0 }
 func (h envStubs) Sethostent(m *base.Module, l0 int32)                            {}
@@ -740,23 +735,16 @@ func (h envStubs) Setresgid(m *base.Module, l0 int32, l1 int32, l2 int32) int32 
 func (h envStubs) Setresuid(m *base.Module, l0 int32, l1 int32, l2 int32) int32   { return 0 }
 func (h envStubs) Setreuid(m *base.Module, l0 int32, l1 int32) int32              { return 0 }
 func (h envStubs) Setservent(m *base.Module, l0 int32)                            {}
-func (h envStubs) Setsid(m *base.Module) int32                                    { return 0 }
 func (h envStubs) Setsockopt(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32 {
 	return 0
 }
-func (h envStubs) Setuid(m *base.Module, l0 int32) int32                                   { return 0 }
 func (h envStubs) Sigaction(m *base.Module, l0 int32, l1 int32, l2 int32) int32            { return 0 }
 func (h envStubs) Sigaddset(m *base.Module, l0 int32, l1 int32) int32                      { return 0 }
-func (h envStubs) Sigdelset(m *base.Module, l0 int32, l1 int32) int32                      { return 0 }
 func (h envStubs) Sigemptyset(m *base.Module, l0 int32) int32                              { return 0 }
 func (h envStubs) Sigfillset(m *base.Module, l0 int32) int32                               { return 0 }
 func (h envStubs) Sigismember(m *base.Module, l0 int32, l1 int32) int32                    { return 0 }
-func (h envStubs) Sigpending(m *base.Module, l0 int32) int32                               { return 0 }
 func (h envStubs) Sigprocmask(m *base.Module, l0 int32, l1 int32, l2 int32) int32          { return 0 }
-func (h envStubs) Sigsuspend(m *base.Module, l0 int32) int32                               { return 0 }
 func (h envStubs) Socketpair(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) int32 { return 0 }
-func (h envStubs) Ttyname(m *base.Module, l0 int32) int32                                  { return 0 }
-func (h envStubs) Tzset(m *base.Module)                                                    {}
 func (h envStubs) Umask(m *base.Module, l0 int32) int32                                    { return 0 }
 
 var _ = fmt.Errorf
@@ -786,102 +774,11 @@ var _ = errors.New
 var _ = fmt.Errorf
 var _ = runtime.SetFinalizer
 
-// Destroy the interpreter (perl_destruct + perl_free). PERL_SYS_TERM runs at
-// process teardown, not here, so the handle is fully torn down but the process
-// stays usable.
-func PerlClose(h uint64) error {
+// Initialize the process-wide Perl interpreter and return an opaque handle
+// (0 on failure). Call once per wasm instance.
+func PerlNew() (uint64, error) {
 	buf := pbNewBuf()
-	buf = pbAppendUint64(buf, 1, h)
-	_, err := invokeMethod(0, 0, buf, wasm2go.Inv_0_0)
-	return err
-}
-
-// Evaluate `src` in the interpreter and return the result as a JSON string:
-//
-//	{"ok":
-//
-// <bool
-// >,"result":
-// <string
-// >,"stdout":
-// <string
-// >,"stderr":
-// <string
-// >,
-//
-//	"error":
-//
-// <string
-// >}
-//
-// `src` is run via eval_pv (a string eval in scalar context). "result" holds
-// the stringification of the returned scalar. "stdout"/"stderr" hold anything
-// printed to STDOUT/STDERR during the eval (captured by reopening them onto
-// in-memory scalars around the call). On a Perl-level die (or a host interrupt,
-// see below), "ok" is false and "error" holds $
-// @
-// (the contents of ERRSV).
-// Package/lexical-our state persists across calls on the same handle (REPL-like).
-//
-// A single JSON string return is used because the bridge generator surfaces
-// only one response value to Go; bundling the outputs keeps one round-trip and
-// one atomic result. The Go wrapper unmarshals it.
-func PerlEval(h uint64, src string) (string, error) {
-	buf := pbNewBuf()
-	buf = pbAppendUint64(buf, 1, h)
-	buf = pbAppendString(buf, 2, src)
-	resp, err := invokeMethod(0, 1, buf, wasm2go.Inv_0_1)
-	if err != nil {
-		return "", err
-	}
-	return readScalarAtField(resp, 1, (*pbReader).readString), nil
-}
-
-// ---- Interruption support ------------------------------------------------
-//
-// Lets a host watchdog goroutine abort a runaway eval (e.g. `while(1){}`)
-// WITHOUT executing any wasm/C code on that instance — which would corrupt the
-// shared linear-memory C stack. Perl gives us a cleaner hook than CPython's
-// eval-breaker: the run loop is pluggable (PL_runops). perl_new installs a
-// custom loop that, on every opcode, tests a host-writable flag word and, when
-// set, calls Perl_croak("Perl execution interrupted"). The croak longjmps to
-// the eval_pv trap, so perl_eval returns cleanly with ok=false and the message
-// in "error" — exactly like a Perl-level die.
-//
-// To interrupt, the host performs a single plain 32-bit store into linear
-// memory (no call into the instance):
-//
-//	*(uint32_t *)perl_interrupt_addr(h) = 1;
-//
-// The guest clears the flag when it fires. Addresses are 32-bit linear-memory
-// offsets (wasm32). Like CPython's eval-breaker, this only fires at opcode
-// boundaries: a single long-running op (a pathological regex, a big sort) is
-// not preempted until it returns to the run loop.
-func PerlInterruptAddr(h uint64) (uint32, error) {
-	buf := pbNewBuf()
-	buf = pbAppendUint64(buf, 1, h)
-	resp, err := invokeMethod(0, 2, buf, wasm2go.Inv_0_2)
-	if err != nil {
-		return 0, err
-	}
-	return readScalarAtField(resp, 1, (*pbReader).readUint32), nil
-}
-
-// Initialize a Perl interpreter and return an opaque handle (0 on failure).
-// Call once per wasm instance.
-//
-// Internally: PERL_SYS_INIT3 (once per process), perl_alloc, perl_construct,
-// perl_parse with a minimal bootstrap (`-e 0`) so the interpreter is ready to
-// eval, then installs the interruptible run loop (see below) by overwriting
-// PL_runops. `lib_dir`, when non-empty, is prepended to
-// so pure-Perl
-// modules can be found on the runtime's WASI filesystem mount; pass NULL/empty
-// to run with only the built-in
-// .
-func PerlNew(libDir string) (uint64, error) {
-	buf := pbNewBuf()
-	buf = pbAppendString(buf, 1, libDir)
-	resp, err := invokeMethod(0, 3, buf, wasm2go.Inv_0_3)
+	resp, err := invokeMethod(0, 0, buf, wasm2go.Inv_0_0)
 	if err != nil {
 		return 0, err
 	}
@@ -895,7 +792,7 @@ func PerlRegexCompile(h uint64, pattern string, patternLen uint64) (uint64, erro
 	buf = pbAppendUint64(buf, 1, h)
 	buf = pbAppendString(buf, 2, pattern)
 	buf = pbAppendUint64(buf, 3, patternLen)
-	resp, err := invokeMethod(0, 4, buf, wasm2go.Inv_0_4)
+	resp, err := invokeMethod(0, 1, buf, wasm2go.Inv_0_1)
 	if err != nil {
 		return 0, err
 	}
@@ -913,7 +810,7 @@ func PerlRegexExec(h uint64, regexH uint64, subject string, subjectLen uint64, s
 	buf = pbAppendString(buf, 3, subject)
 	buf = pbAppendUint64(buf, 4, subjectLen)
 	buf = pbAppendUint64(buf, 5, startOffset)
-	resp, err := invokeMethod(0, 5, buf, wasm2go.Inv_0_5)
+	resp, err := invokeMethod(0, 2, buf, wasm2go.Inv_0_2)
 	if err != nil {
 		return 0, err
 	}
@@ -925,21 +822,6 @@ func PerlRegexFree(h uint64, regexH uint64) error {
 	buf := pbNewBuf()
 	buf = pbAppendUint64(buf, 1, h)
 	buf = pbAppendUint64(buf, 2, regexH)
-	_, err := invokeMethod(0, 6, buf, wasm2go.Inv_0_6)
+	_, err := invokeMethod(0, 3, buf, wasm2go.Inv_0_3)
 	return err
-}
-
-// Match a compiled expression against one byte string. Returns 1 for a match,
-// 0 for no match, and -1 on a Perl exception.
-func PerlRegexMatch(h uint64, regexH uint64, subject string, subjectLen uint64) (int32, error) {
-	buf := pbNewBuf()
-	buf = pbAppendUint64(buf, 1, h)
-	buf = pbAppendUint64(buf, 2, regexH)
-	buf = pbAppendString(buf, 3, subject)
-	buf = pbAppendUint64(buf, 4, subjectLen)
-	resp, err := invokeMethod(0, 7, buf, wasm2go.Inv_0_7)
-	if err != nil {
-		return 0, err
-	}
-	return readScalarAtField(resp, 1, (*pbReader).readInt32), nil
 }

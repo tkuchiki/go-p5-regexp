@@ -62,3 +62,26 @@ For the closest native comparison, use the same Perl version recorded in
 
 Detailed result snapshots are maintained in the
 [project Wiki](https://github.com/tkuchiki/go-p5-regexp/wiki/Benchmarks).
+
+## Runtime size
+
+Run the size harness from the repository root to measure the checked-in
+runtime, target-specific generated source, a minimal consumer binary, and an
+isolated Go build cache:
+
+```console
+./benchmarks/size/run.sh
+```
+
+The target defaults to the host. Set `P5REGEXP_SIZE_GOOS` and
+`P5REGEXP_SIZE_GOARCH` to measure another target, for example:
+
+```console
+P5REGEXP_SIZE_GOOS=linux P5REGEXP_SIZE_GOARCH=amd64 \
+./benchmarks/size/run.sh
+```
+
+The harness uses a fresh build cache on every run. It reports source and
+binary sizes separately because files excluded by build constraints still
+affect module downloads and builder images but are not linked into the final
+application binary.

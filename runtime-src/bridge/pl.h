@@ -26,44 +26,14 @@
 #include <cstdint>
 #include <string>
 
-/* Initialize a Perl interpreter and return an opaque handle (0 on failure).
- * Call once per wasm instance.
- *
- * Internally: PERL_SYS_INIT3 (once per process), perl_alloc, perl_construct,
- * perl_parse with a minimal bootstrap (`-e 0`) so the interpreter is ready to
- * eval, then installs the interruptible run loop (see below) by overwriting
- * PL_runops. `lib_dir`, when non-empty, is prepended to @INC so pure-Perl
- * modules can be found on the runtime's WASI filesystem mount; pass NULL/empty
- * to run with only the built-in @INC. */
-uint64_t perl_new(const char *lib_dir);
-
-/* Evaluate `src` in the interpreter and return the result as a JSON string:
- *
- *   {"ok":<bool>,"result":<string>,"stdout":<string>,"stderr":<string>,
- *    "error":<string>}
- *
- * `src` is run via eval_pv (a string eval in scalar context). "result" holds
- * the stringification of the returned scalar. "stdout"/"stderr" hold anything
- * printed to STDOUT/STDERR during the eval (captured by reopening them onto
- * in-memory scalars around the call). On a Perl-level die (or a host interrupt,
- * see below), "ok" is false and "error" holds $@ (the contents of ERRSV).
- * Package/lexical-our state persists across calls on the same handle (REPL-like).
- *
- * A single JSON string return is used because the bridge generator surfaces
- * only one response value to Go; bundling the outputs keeps one round-trip and
- * one atomic result. The Go wrapper unmarshals it. */
-std::string perl_eval(uint64_t h, const char *src);
+/* Initialize the process-wide Perl interpreter and return an opaque handle
+ * (0 on failure). Call once per wasm instance. */
+uint64_t perl_new();
 
 /* Compile a byte-oriented Perl regular expression and return an opaque handle.
  * On failure, returns 0 and writes the Perl exception to error. */
 uint64_t perl_regex_compile(uint64_t h, const char *pattern,
                             uint64_t pattern_len, std::string *error);
-
-/* Match a compiled expression against one byte string. Returns 1 for a match,
- * 0 for no match, and -1 on a Perl exception. */
-int32_t perl_regex_match(uint64_t h, uint64_t regex_h,
-                         const char *subject, uint64_t subject_len,
-                         std::string *error);
 
 /* Search from start_offset and return byte-offset pairs for the complete
  * match and every capture as comma-separated integers. Unmatched captures
@@ -76,32 +46,5 @@ int32_t perl_regex_exec(uint64_t h, uint64_t regex_h,
 
 /* Release a handle returned by perl_regex_compile. */
 void perl_regex_free(uint64_t h, uint64_t regex_h);
-
-/* Destroy the interpreter (perl_destruct + perl_free). PERL_SYS_TERM runs at
- * process teardown, not here, so the handle is fully torn down but the process
- * stays usable. */
-void perl_close(uint64_t h);
-
-/* ---- Interruption support ------------------------------------------------
- *
- * Lets a host watchdog goroutine abort a runaway eval (e.g. `while(1){}`)
- * WITHOUT executing any wasm/C code on that instance — which would corrupt the
- * shared linear-memory C stack. Perl gives us a cleaner hook than CPython's
- * eval-breaker: the run loop is pluggable (PL_runops). perl_new installs a
- * custom loop that, on every opcode, tests a host-writable flag word and, when
- * set, calls Perl_croak("Perl execution interrupted"). The croak longjmps to
- * the eval_pv trap, so perl_eval returns cleanly with ok=false and the message
- * in "error" — exactly like a Perl-level die.
- *
- * To interrupt, the host performs a single plain 32-bit store into linear
- * memory (no call into the instance):
- *
- *   *(uint32_t *)perl_interrupt_addr(h) = 1;
- *
- * The guest clears the flag when it fires. Addresses are 32-bit linear-memory
- * offsets (wasm32). Like CPython's eval-breaker, this only fires at opcode
- * boundaries: a single long-running op (a pathological regex, a big sort) is
- * not preempted until it returns to the run loop. */
-uint32_t perl_interrupt_addr(uint64_t h); /* &interrupt flag word (write 1 to trip) */
 
 #endif /* PERLEMBED_H */

@@ -14,7 +14,7 @@ The goal is Perl 5 regex behavior through a familiar Go API. It does not aim
 for drop-in compatibility with `regexp` or to outperform RE2.
 
 > [!NOTE]
-> This repository includes an approximately 76 MiB pure-Go translation of the
+> This repository includes an approximately 48 MiB pure-Go translation of the
 > Perl runtime. Bundling the runtime makes the library self-contained: it does
 > not depend on a system Perl installation or cgo, uses a fixed Perl version,
 > and supports normal Go cross-compilation. The trade-off is a larger repository
@@ -22,6 +22,12 @@ for drop-in compatibility with `regexp` or to outperform RE2.
 > Applications that import this package also include the required runtime code
 > and data in their compiled binaries; the exact binary-size increase depends
 > on the Go toolchain, target platform, and build options.
+
+The regex-only runtime introduced after v0.1.0 removes Perl's unused optional
+XS extensions and unused bridge entry points. On darwin/arm64 with Go 1.26.5,
+the checked-in runtime is 49,639,479 bytes and a stripped minimal consumer is
+11,037,394 bytes. Run the size harness in `benchmarks/size` for the current
+toolchain and target.
 
 ## Installation
 
@@ -109,27 +115,28 @@ See [benchmarks](benchmarks/README.md) for the reproducible comparison with Go
 `regexp` and native Perl, including input-scaling and backtracking-sensitive cases.
 
 Representative typed-bridge results from Apple M2, Go 1.26.5, and embedded
-Perl 5.42.2 are shown below. These rows are medians from three 500 ms runs.
+Perl 5.42.2 are shown below. These rows are medians from five focused 500 ms
+runs after the regex-only runtime reduction.
 
 ```text
 goos: darwin
 goarch: arm64
 cpu: Apple M2
 
-BenchmarkSimpleMatch/stdlib-8                         2816352       212.7 ns/op
-BenchmarkSimpleMatch/go-p5-regexp-8                    238447      2516   ns/op
-BenchmarkLinearMatch/bytes=1024/stdlib-8                49008     12245   ns/op
-BenchmarkLinearMatch/bytes=1024/go-p5-regexp-8         270585      2112   ns/op
-BenchmarkLinearMatch/bytes=32768/stdlib-8                1531    387219   ns/op
-BenchmarkLinearMatch/bytes=32768/go-p5-regexp-8          54423     10962   ns/op
-BenchmarkPerlFeatureBackreference-8                     292220      2061   ns/op
-BenchmarkPerlFeatureLookbehind-8                        254365      2332   ns/op
+BenchmarkSimpleMatch/stdlib-8                                      209.3 ns/op
+BenchmarkSimpleMatch/go-p5-regexp-8                               2667   ns/op
+BenchmarkLinearMatch/bytes=1024/stdlib-8                          12076   ns/op
+BenchmarkLinearMatch/bytes=1024/go-p5-regexp-8                     2255   ns/op
+BenchmarkLinearMatch/bytes=32768/stdlib-8                         629172   ns/op
+BenchmarkLinearMatch/bytes=32768/go-p5-regexp-8                    18869   ns/op
+BenchmarkPerlFeatureBackreference-8                                2183   ns/op
+BenchmarkPerlFeatureLookbehind-8                                   2809   ns/op
 ```
 
 Reproduce the comparison with the matching native Perl version:
 
 ```console
-P5REGEXP_GO_COUNT=3 \
+P5REGEXP_GO_COUNT=5 \
 P5REGEXP_GO_BENCHTIME=500ms \
 P5REGEXP_BENCH_SECONDS=0.25 \
 P5REGEXP_PERL=/opt/homebrew/bin/perl \
