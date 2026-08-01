@@ -1,0 +1,55 @@
+name: Test
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Go ${{ matrix.go-version }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        go-version:
+          - 1.25.x
+          - stable
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Set up Go
+        uses: actions/setup-go@v6
+        with:
+          go-version: ${{ matrix.go-version }}
+          cache: true
+          cache-dependency-path: go.mod
+
+      - name: Test
+        run: go test -count=1 ./...
+
+      - name: Test Pure Go backend
+        run: go test -count=1 -tags=purego ./...
+
+      - if: matrix.go-version == 'stable'
+        parallel:
+          - name: Build linux/arm64
+            run: GOOS=linux GOARCH=arm64 go build ./...
+
+          - name: Build darwin/arm64
+            run: GOOS=darwin GOARCH=arm64 go build ./...
+
+          - name: Build windows/amd64
+            run: GOOS=windows GOARCH=amd64 go build ./...

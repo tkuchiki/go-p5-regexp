@@ -1,5 +1,8 @@
 # go-p5-regexp
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/tkuchiki/go-p5-regexp.svg)](https://pkg.go.dev/github.com/tkuchiki/go-p5-regexp)
+[![Test](https://github.com/tkuchiki/go-p5-regexp/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/tkuchiki/go-p5-regexp/actions/workflows/test.yml)
+
 Perl 5 regular expressions for Go—no cgo or external Perl required.
 
 > [!WARNING]
